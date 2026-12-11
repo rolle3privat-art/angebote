@@ -1,5 +1,5 @@
 SUPERMARKT-ANGEBOTE 07.12.2026 bis 13.12.2026
-Stand: 11.12.2026 12:01 | 914 Angebote zum Kochen
+Stand: 11.12.2026 18:01 | 914 Angebote zum Kochen
 WOCHENSTART: 2026-12-07
 VOLLSTÄNDIG: ja
 LÄDEN: Kaufland 185 | Netto Marken-Discount 154 | REWE 140 | Lidl 136 | PENNY 125 | ALDI Nord 102 | NORMA 42 | nahkauf 30
@@ -151,7 +151,7 @@ Netto Marken-Discount | Gemischt-Hackfleisch (Gut Ponholz) | Hackfleisch gemisch
 nahkauf | Hackfleisch gemischt (Metzgerei Wilhelm Brandenburg) | Hackfleisch gemischt · Hack · natur | vom Rind und Schwein, je 250-g-Pckg. | 2,49 EUR für 250 g = 9,96 EUR/kg
 REWE | Hackfleisch gemischt (Metzgerei Wilhelm Brandenburg) | Hackfleisch gemischt · Hack · natur | vom Rind und Schwein, je 250-g-Pckg. | 2,49 EUR für 250 g = 9,96 EUR/kg
 nahkauf | Big City Pizza (Original Wagner) | Hähnchen · natur · tiefgekühlt · unsicher | HINWEIS: MIT APP 0,10 € REWE BONUS BBQ Chicke | 1,79 EUR für 440 g = 4,07 EUR/kg (nur mit Kunden-App)
-REWE | Big City Pizza BBQ Chicken (Original Wagner) | Hähnchen · natur · tiefgekühlt · unsicher | HINWEIS: MIT APP 0,10 € REWE BONUS  BBQ Chick | 1,79 EUR für 440 g = 4,07 EUR/kg (nur mit Kunden-App)
+REWE | Big City Pizza BBQ Chicken (Original Wagner) | Hähnchen · natur · tiefgekühlt · unsicher | HINWEIS: MIT APP 0,10 € REWE BONUS tiefgefror | 1,79 EUR für 440 g = 4,07 EUR/kg (nur mit Kunden-App)
 REWE | Pappardelle Creme Spinaci (Frosta) | Hähnchen · tiefgekühlt · unsicher | oder Butter Chicken tiefgefroren, je 500-g-Bt | 2,22 EUR für 500 g = 4,44 EUR/kg
 PENNY | Chicken Nuggets | Hähnchen · paniert | HINWEIS: MIT PENNY APP Mit Barbecue- und Süßs | 3,99 EUR für 750 g = 5,32 EUR/kg (nur mit Kunden-App)
 Kaufland | Hähnchen (K-Purland) | Hähnchen · natur · unsicher | ohne Hals und Innereien, HKL A, ca. 1,4-kg-St | 5,49 EUR je kg (Grundpreis, keine Packung)
@@ -342,7 +342,7 @@ PENNY | Thunfisch-Filets Naturale - ohne Öl (Saupiquet) | Thunfisch · Filet ·
 Lidl | Veganer Bio Mandeldrink (Vemondo) | Fleischersatz · Fleischersatz | ohne Zucker Je 1 l | 1,35 EUR je l (Grundpreis, keine Packung)
 PENNY | Traubensaft vegane (Paradiso) | Fleischersatz · Fleischersatz | Premium-Direktsaft, je 1 l | 1,39 EUR je l (Grundpreis, keine Packung)
 PENNY | Orangensaft vegan (Paradiso Fruchtsaft) | Fleischersatz · Fleischersatz | 2 Mit Fruchtfleisch, je 1 l | 2,19 EUR je l (Grundpreis, keine Packung)
-PENNY | Direktsaft Orange vegan (Penny Ready) | Fleischersatz · Fleischersatz | 3 Mit Fruchtfleisch, zzgl. 0.25 Pfand, je 1 l | 2,49 EUR je l (Grundpreis, keine Packung)
+PENNY | Direktsaft Orange vegan (Penny Ready) | Fleischersatz · Fleischersatz | 3 Ohne Fruchtfleisch, zzgl. 0.25 Pfand, je 1  | 2,49 EUR je l (Grundpreis, keine Packung)
 Kaufland | Sahnejoghurt (Zott) | Fleischersatz · Fleischersatz | oder Pure Joy Joghurt bzw. veganes Dessert, v | 0,39 EUR für 140 g = 2,79 EUR/kg | erst ab Freitag
 Lidl | Aceto Balsamico vegan (Acentino) | Fleischersatz · Fleischersatz | oder Condimento Versch. Sorten. Je 500 ml | 1,49 EUR für 500 ml = 2,98 EUR/l | erst ab Dienstag
 Netto Marken-Discount | Pflanzenmargarine Vegan (vehappy) | Fleischersatz · Fleischersatz | 500 g | 1,49 EUR für 500 g = 2,98 EUR/kg
@@ -360,7 +360,7 @@ Lidl | Veganer Auschnitt (Rügenwalder Mühle) | Fleischersatz · Fleischersatz 
 Kaufland | Obazda (Alpenhain) | Fleischersatz · Fleischersatz | oder Opflanzda Käsezubereitung, versch. Sorte | 1,49 EUR für 125 g = 11,92 EUR/kg | erst ab Donnerstag
 Kaufland | Royal Nuts Vegan (K-Classic) | Fleischersatz · Fleischersatz | Edelnuss-Mischung mit Mandeln, Haselnuss-, Ca | 2,39 EUR für 200 g = 11,95 EUR/kg
 Kaufland | Dessertsaucen Vegan (Schwartau) | Fleischersatz · Fleischersatz | versch. Sorten je 125-ml-Fl. | 1,69 EUR für 125 ml = 13,52 EUR/l
-REWE | Vegane Mühlen Schnitzel (Rügenwalder Mühle) | Fleischersatz · Fleischersatz | je 2 x 90-g-Pckg. oder Vegane Mühlen Cordon b | 2,49 EUR für 180 g = 13,83 EUR/kg
+REWE | Vegane Mühlen Schnitzel (Rügenwalder Mühle) | Fleischersatz · Fleischersatz · tiefgekühlt | je 2 x 90-g-Pckg. oder Vegane Mühlen Cordon B | 2,49 EUR für 180 g = 13,83 EUR/kg
 PENNY | Veganer Aufschnitt (Rügenwalder Mühle) | Fleischersatz · Fleischersatz | Versch. Sorten, je 80 g | 1,11 EUR für 80 g = 13,88 EUR/kg | erst ab Donnerstag
 REWE | Bio Maronen vegan (Rewe Bio) | Fleischersatz · Fleischersatz | Italien, je 200-g-Pckg. | 3,33 EUR für 200 g = 16,65 EUR/kg
 REWE | Vegan Steak (Planted) | Fleischersatz · Fleischersatz | je 150-g-Schale | 2,99 EUR für 150 g = 19,93 EUR/kg
@@ -605,7 +605,7 @@ NORMA | Käsekrainer XXL (St. Alpine/Schirnhofer) | Käse | Im Aktionskühlregal
 PENNY | Frischkäse (Bresso) | Käse | Versch. Sorten, je 150 g oder Portionen je 8  | 1,29 EUR für 150 g = 8,60 EUR/kg
 Lidl | Mozzarella (Galbani) | Käse | Tris Gekühlt. Je 375 g 3er-Pack | 3,33 EUR für 375 g = 8,88 EUR/kg | erst ab Donnerstag
 nahkauf | Butterkäse (Bauer) | Käse | halbf. Schnittkäse, 45% Fett i.Tr., je 100 g | 0,89 EUR je 100 g (Grundpreis, keine Packung)
-REWE | Butterkäse (Bauer) | Käse | halbf. Schnittkäse, 45% Fett i.Tr., je 100 g | 0,89 EUR je 100 g (Grundpreis, keine Packung)
+REWE | Butterkäse (Bauer) | Käse | halbfester Schnittkäse, 45% Fett i.Tr., je 10 | 0,89 EUR je 100 g (Grundpreis, keine Packung)
 Netto Marken-Discount | Käse (Leerdammer) | Käse | HINWEIS: MIT NETTO PLUS APP 1.11 € 125 g – 14 | 1,29 EUR für 140 g = 9,21 EUR/kg (nur mit Kunden-App)
 Kaufland | Butterkäse (Meggle) | Käse | oder Hartkäse in Scheiben, versch. Sorten, 45 | 1,39 EUR für 150 g = 9,27 EUR/kg
 ALDI Nord | Käse für den Ofen XXL (Milsani) | Käse | Weichkäsespezialität, verschiedene Sorten, So | 2,99 EUR für 320 g = 9,34 EUR/kg
@@ -698,13 +698,13 @@ Kaufland | Fruchtjoghurt XXL (K-Classic) | Quark/Joghurt | mild, 5 % Fett im Mil
 Kaufland | Joghurt (Landliebe) | Quark/Joghurt | Fruchtjoghurt 3,8 %, versch. Sorten, oder Rah | 4,00 EUR für 2000 g = 2,00 EUR/kg
 Lidl | Skyr Natur (Milbona) | Quark/Joghurt | Gekühlt. Je 1 kg | 2,19 EUR je kg (Grundpreis, keine Packung)
 REWE | Joghurt mit der Ecke (Müller) | Quark/Joghurt | versch. Sorten, je 150-g-Becher | 0,33 EUR für 150 g = 2,20 EUR/kg
+ALDI Nord | Joghurt mit der Ecke (Müller) | Quark/Joghurt | Verschiedene Sorten, Sorten: Typ Schwarzwälde | 0,35 EUR für 150 g = 2,33 EUR/kg
 Kaufland | Actimel Joghurt (Danone) | Quark/Joghurt | 2 % Fett im Milchanteil, versch. Sorten, gekü | 1,99 EUR für 799 g = 2,49 EUR/kg
 Netto Marken-Discount | Konditor Quark (Lieblings) | Quark/Joghurt | gekühlt 500 g | 1,29 EUR für 500 g = 2,58 EUR/kg
-ALDI Nord | Joghurt mit der Ecke (Müller) | Quark/Joghurt | Verschiedene Sorten, Sorten: Pokemon Flammen  | 0,35 EUR für 135 g = 2,59 EUR/kg
 REWE | Froop Joghurt (Müller) | Quark/Joghurt | versch. Sorten, je 150-g-Becher | 0,39 EUR für 150 g = 2,60 EUR/kg
 Kaufland | Quark Genuss (Exquisa) | Quark/Joghurt | nur 0,2% Fett, versch. Sorten, gekühlt  je  5 | 1,49 EUR für 500 g = 2,98 EUR/kg
 Lidl | Quark-Traum (Milbona) | Quark/Joghurt | Versch. Sorten. Gekühlt. 0,2 % Fett. Je 500 g | 1,49 EUR für 500 g = 2,98 EUR/kg
-ALDI Nord | Cremig & Quarkig (Weihenstephan) | Quark/Joghurt | Verschiedene Sorten, Sorten: Himbeere, Erdbee | 1,69 EUR für 500 g = 3,38 EUR/kg
+ALDI Nord | Cremig & Quarkig (Weihenstephan) | Quark/Joghurt | Verschiedene Sorten, Sorten: Bourbon-Vanille, | 1,69 EUR für 500 g = 3,38 EUR/kg
 Kaufland | Sour Cream Quark (Sachsenland) | Quark/Joghurt | versch. Sorten, 10 - 40 % Fett i. Tr., gekühl | 0,69 EUR für 200 g = 3,45 EUR/kg
 Netto Marken-Discount | Skyr to go (Müller) | Quark/Joghurt | gekühlt, versch. Sorten 330 g zzgl. Pfand 0.2 | 1,29 EUR für 330 g = 3,91 EUR/kg | erst ab Donnerstag
 Netto Marken-Discount | Feinjoghurt (Mövenpick) | Quark/Joghurt | oder Sahnepudding 150 g gekühlt, versch. Sort | 0,69 EUR für 150 g = 4,60 EUR/kg
@@ -725,7 +725,7 @@ Lidl | Schlagsahne (Milbona) | Sahne | laktosefrei Mind. 30 % Fett. Je 200 g | 0
 REWE | Schlagsahne (Weihenstephan) | Sahne | 32% Fett, je 500-g-Pckg. | 2,49 EUR für 500 g = 4,98 EUR/kg
 PENNY | Sahnemeerrettich (Würz&Co) | Sahne | je 185 g | 0,99 EUR für 185 g = 5,35 EUR/kg
 REWE | Sahnemeerrettich (ja!) | Sahne | je 185-g-Glas | 0,99 EUR für 185 g = 5,35 EUR/kg | erst ab Dienstag
-REWE | Crème fraîche (Rewe Bio) | Sahne | je 150-g-Becher | 0,85 EUR für 150 g = 5,67 EUR/kg
+REWE | Crème fraîche (Rewe Bio) | Sahne | Naturland je 150-g-Becher | 0,85 EUR für 150 g = 5,67 EUR/kg
 Lidl | Sprühsahne (Milbona) | Sahne | Versch. Sorten. Je 250/255 g | 1,69 EUR für 250 g = 6,76 EUR/kg | erst ab Donnerstag
 Kaufland | Sprühsahne (K-Classic) | Sahne | mind. 30 % Fett je 250-ml-Dose | 1,79 EUR für 250 ml = 7,16 EUR/l
 Kaufland | Bayerischer Meerrettich Alpensahne (Schamel) | Sahne | je 135-g-Glas | 1,49 EUR für 135 g = 11,04 EUR/kg
@@ -975,7 +975,7 @@ PENNY | Tafelmeerrettich (Würz&Co) | unsicher | je 190 g | 0,99 EUR für 190 g 
 REWE | Tafelmeerrettich (ja!) | unsicher | je 190-g-Glas | 0,99 EUR für 190 g = 5,21 EUR/kg | erst ab Dienstag
 Lidl | Meerrettich (Kania) | unsicher | Versch. Sorten. Je 185/190 g | 0,99 EUR für 185 g = 5,35 EUR/kg | erst ab Dienstag
 Netto Marken-Discount | Hefezopf (Lieblings) | unsicher | versch. Sorten 440 g | 2,49 EUR für 440 g = 5,66 EUR/kg
-NORMA | Kidney Bohnen / Erbsen & Möhrchen / Goldmais (Bonduelle) | unsicher | z.B. Goldmais je 4 x 150 g,, Abtr.-Gew. 560 g | 3,19 EUR für 560 g = 5,70 EUR/kg | erst ab Freitag
+NORMA | Kidney Bohnen / Erbsen & Möhrchen / Goldmais (Bonduelle) | unsicher | z.B. Goldmais je 4 x 150 g,, Abtr.-Gew. 560 g | 3,19 EUR für 560 g = 5,70 EUR/kg
 Kaufland | Frischei-Waffeln (Schuh's) | unsicher | Herz- oder Frischeiwaffeln je 165 - 250-g-Pac | 1,49 EUR für 250 g = 5,96 EUR/kg
 Kaufland | Pastinaken | unsicher | Demeter dtsch.  oder Petersilienwurzeln Kl. I | 1,79 EUR für 300 g = 5,97 EUR/kg
 ALDI Nord | Bayerischer Leberkäs (Alpenschmaus) | unsicher | Zum Fertigbacken, 1-kg-Packung | 5,99 EUR für 1000 g = 5,99 EUR/kg
@@ -1164,8 +1164,8 @@ Kaufland | Pilsner (Ur Krostitzer) | auch alkoholfrei (+ 3.10 Pfand) je Ka. 20 x
 nahkauf | Edel Pils (Köstritzer) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand, auch alkoholfrei | 9,99 EUR
 Netto Marken-Discount | Pilsner (Radeberger Pilsner) | oder Alkoholfrei 20 x 0,5 l zzgl. Pfand 3.10 | 9,99 EUR
 Netto Marken-Discount | Landbier (Original Turmbläser) | 20 x 0,5 l zzgl. Pfand 4.50 | 9,99 EUR
-REWE | Edel Pils (Köstritzer) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 9,99 EUR
 REWE | Pils (Warsteiner) | oder alkoholfrei versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 9,99 EUR
+REWE | Edel Pils (Köstritzer) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 9,99 EUR
 PENNY | Pils (Beck's) | HINWEIS: MIT PENNY APP 9.49 € Zzgl. 3.10 Pfand, je 20 x 0,5 l | 10,49 EUR | Kunden-App beachten
 Kaufland | Premium Pilsener (Warsteiner) | HINWEIS: MIT KAUFLAND CARD XTRA 9.99 €  auch alkoholfrei (+ 3.10 Pfand) je Ka. 20 x 0,5-l- | 10,99 EUR | Kunden-App beachten | erst ab Donnerstag
 Netto Marken-Discount | Feinherbes Pilsner (Ur Krostitzer) | 20 x 0,5 l zzgl. Pfand 3.10 | 10,99 EUR
