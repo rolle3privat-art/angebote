@@ -1,5 +1,5 @@
 SUPERMARKT-ANGEBOTE 07.12.2026 bis 13.12.2026
-Stand: 10.12.2026 18:01 | 914 Angebote zum Kochen
+Stand: 11.12.2026 06:01 | 914 Angebote zum Kochen
 WOCHENSTART: 2026-12-07
 VOLLSTÄNDIG: ja
 LÄDEN: Kaufland 185 | Netto Marken-Discount 154 | REWE 140 | Lidl 136 | PENNY 125 | ALDI Nord 102 | NORMA 42 | nahkauf 30
@@ -40,7 +40,7 @@ Aufbau: Gericht | Sterne | Urteil | zuletzt im Plan | Hinweis
 Kartoffel - Spinat - Auflauf von tattva | noch keine Sterne | noch nicht bewertet | zuletzt 03.12.2026 | PAUSE
 Lachs aus dem Backofen von Susanne253 | noch keine Sterne | noch nicht bewertet | zuletzt 06.12.2026 | PAUSE
 Pizza Margherita - nach italienischer Art von ugl82 | noch keine Sterne | noch nicht bewertet | zuletzt 07.12.2026 | PAUSE
-Schweinekoteletts in Zwiebel-Senf-Sauce von milz-alfred | noch keine Sterne | noch nicht bewertet | zuletzt – | -
+Schweinekoteletts in Zwiebel-Senf-Sauce von milz-alfred | noch keine Sterne | noch nicht bewertet | zuletzt 11.12.2026 | PAUSE
 
 == GRUNDLEBENSMITTEL IM ANGEBOT (174) – je Sorte die 3 günstigsten nach Grundpreis ==
 Butter | Netto Marken-Discount | Laugen-Butter-Ecke (Netto Backstube) | Stück | 0,69 EUR für 1 Stk
@@ -151,7 +151,7 @@ Netto Marken-Discount | Gemischt-Hackfleisch (Gut Ponholz) | Hackfleisch gemisch
 nahkauf | Hackfleisch gemischt (Metzgerei Wilhelm Brandenburg) | Hackfleisch gemischt · Hack · natur | vom Rind und Schwein, je 250-g-Pckg. | 2,49 EUR für 250 g = 9,96 EUR/kg
 REWE | Hackfleisch gemischt (Metzgerei Wilhelm Brandenburg) | Hackfleisch gemischt · Hack · natur | vom Rind und Schwein, je 250-g-Pckg. | 2,49 EUR für 250 g = 9,96 EUR/kg
 nahkauf | Big City Pizza (Original Wagner) | Hähnchen · natur · tiefgekühlt · unsicher | HINWEIS: MIT APP 0,10 € REWE BONUS BBQ Chicke | 1,79 EUR für 440 g = 4,07 EUR/kg (nur mit Kunden-App)
-REWE | Big City Pizza BBQ Chicken (Original Wagner) | Hähnchen · natur · tiefgekühlt · unsicher | HINWEIS: MIT APP 0,10 € REWE BONUS  BBQ Chick | 1,79 EUR für 440 g = 4,07 EUR/kg (nur mit Kunden-App)
+REWE | Big City Pizza BBQ Chicken (Original Wagner) | Hähnchen · natur · tiefgekühlt · unsicher | HINWEIS: MIT APP 0,10 € REWE BONUS tiefgefror | 1,79 EUR für 440 g = 4,07 EUR/kg (nur mit Kunden-App)
 REWE | Pappardelle Creme Spinaci (Frosta) | Hähnchen · tiefgekühlt · unsicher | oder Butter Chicken tiefgefroren, je 500-g-Bt | 2,22 EUR für 500 g = 4,44 EUR/kg
 PENNY | Chicken Nuggets | Hähnchen · paniert | HINWEIS: MIT PENNY APP Mit Barbecue- und Süßs | 3,99 EUR für 750 g = 5,32 EUR/kg (nur mit Kunden-App)
 Kaufland | Hähnchen (K-Purland) | Hähnchen · natur · unsicher | ohne Hals und Innereien, HKL A, ca. 1,4-kg-St | 5,49 EUR je kg (Grundpreis, keine Packung)
@@ -236,12 +236,12 @@ REWE | Irische Rinder-Hüftsteak (Metzgerei Black Premium) | Rind · Steak · na
 Lidl | Deluxe Wagyu-Beefsteak (Sansibar) | Rind · Steak · natur | Vom australischen Wagyu-Rind. Mind. 28 Tage g | 7,99 EUR für 229 g = 34,89 EUR/kg | erst ab Donnerstag
 REWE | Rinder-Beinscheiben (Metzgerei Black Premium) | Rind · Suppenfleisch · natur | je 100 g | 1,29 EUR je 100 g (Grundpreis, keine Packung)
 REWE | Rinder-Suppenfleisch (Metzgerei Black Premium) | Rind · Suppenfleisch · Fertiggericht | mit Knochen, je 100 g | 1,49 EUR je 100 g (Grundpreis, keine Packung)
+Kaufland | Minecraft 21268 Das Babyschwein-Haus (LEGO) | Schwein · unsicher | Details im Prospekt | 19,99 EUR für 250 Stk
 Kaufland | Schweineleber (K-Purland) | Schwein · unsicher | deftig-herzhaft, am Stück, gekühlt je kg | 1,99 EUR je kg (Grundpreis, keine Packung)
 Kaufland | XXL Schälrippchen (K-Purland) | Schwein · natur · unsicher | vom Schwein, natur, gekühlt je kg (entspr. z. | 3,99 EUR je kg (Grundpreis, keine Packung) | erst ab Donnerstag
 ALDI Nord | Frikadellenbällchen XXL (Gut Drei Eichen) | Schwein · unsicher | Aus Schweinefleisch, z. T. fein zerkleinert,  | 2,99 EUR für 600 g = 4,98 EUR/kg
 Netto Marken-Discount | Schweine-Magerbäckchen | Schwein · unsicher | zart 400 g | 5,29 EUR für 400 g = 13,22 EUR/kg
 REWE | Kasselersalat Tropicana (Rewe) | Schwein · Fertiggericht | je 100 g | 1,59 EUR je 100 g (Grundpreis, keine Packung)
-Kaufland | Minecraft 21268 Das Babyschwein-Haus (LEGO) | Schwein · unsicher | Details im Prospekt | 19,99 EUR für 1 Stk
 Netto Marken-Discount | Schweine-Bauch | Schwein · Bauch · natur | mit Knochen, vakuumverpackt, ca. 2,5 kg 1 kg | 3,99 EUR je kg (Grundpreis, keine Packung) | erst ab Freitag | nur bis Freitag
 Kaufland | Schweinebauch (K-Purland) | Schwein · Bauch · natur | mit Knochen, am Stück, gekühlt je kg | 4,49 EUR je kg (Grundpreis, keine Packung)
 Kaufland | Kasseler Frühstücksbauch (K-Purland) | Schwein · Bauch · geräuchert | vom Schwein, geräuchert, gekühlt je kg | 4,99 EUR je kg (Grundpreis, keine Packung)
@@ -309,7 +309,7 @@ Lidl | DELUXE Black Tiger Garnelen Tiefgefroren (Sansibar) | Garnelen · tiefgek
 PENNY | White Tiger Garnelen (Best Moments) | Garnelen · geschält · gegart | je 720 g | 9,99 EUR für 720 g = 13,88 EUR/kg
 ALDI Nord | White-Tiger-Garnelen XXL (Golden Seafood) | Garnelen · geschält · gegart | Geschält, gekocht, ohne Schwanzsegment, 540-g | 7,99 EUR für 540 g = 14,80 EUR/kg
 Kaufland | Garnelen (Yuu‘n‘mee) | Garnelen · mit Schale · gegart · tiefgekühlt | Riesengarnelen roh, Garnelen gekocht oder in  | 9,99 EUR für 400 g = 24,97 EUR/kg
-NORMA | Herings-Filets (Appel) | Hering · Filet · natur | z.B. Harissa-Sauce je 190 g | 1,11 EUR für 190 g = 5,84 EUR/kg
+NORMA | Herings-Filets (Appel) | Hering · Filet · natur | z.B. Harissa-Sauce je 190 g | 1,11 EUR für 190 g = 5,84 EUR/kg | erst ab Freitag
 NORMA | Matjesfilethappen (Kapitan Navi) | Hering · Filet · natur | Im Aktionskühlregal, je 800 g | 4,99 EUR für 800 g = 6,24 EUR/kg | erst ab Freitag
 Netto Marken-Discount | Edle Matjes filets nach nordischer Art (Berida) | Hering · Filet · natur | gekühlt 256 g | 1,99 EUR für 256 g = 7,77 EUR/kg
 NORMA | Gourmet Matjesfilets XXL (Tide) | Hering · Filet · natur | Im Aktionskühlregal, je 286 g | 2,79 EUR für 286 g = 9,76 EUR/kg
@@ -322,7 +322,7 @@ Kaufland | Lachsforelle (K-Classic) | Lachs · geräuchert | kaltgeräuchert, in
 REWE | Räucherlachs (Rewe Feine Welt) | Lachs · geräuchert | je 150-g-Pckg | 3,49 EUR für 150 g = 23,27 EUR/kg
 Netto Marken-Discount | Lachs Forelle (Seagold) | Lachs · unsicher | gekühlt 100 g | 2,49 EUR für 100 g = 24,90 EUR/kg
 PENNY | Räucherlachs (Best Moments) | Lachs · geräuchert | Isländischer je 100 g | 2,59 EUR je 100 g (Grundpreis, keine Packung)
-REWE | Räucherlachs (Rewe Feine Welt) | Lachs · geräuchert | Isländischer Räucherlachs je 100-g-Pckg. | 3,19 EUR je 100 g (Grundpreis, keine Packung)
+REWE | Räucherlachs (Rewe Feine Welt) | Lachs · geräuchert | Isländischer je 100-g-Pckg. | 3,19 EUR je 100 g (Grundpreis, keine Packung)
 Netto Marken-Discount | Lachs-Carpaccio (Lieblings) | Lachs · unsicher | gekühlt, mit 14 g Vinaigrette + 10 g Parmigia | 3,99 EUR für 124 g = 32,18 EUR/kg
 REWE | Bio-Räucherlachs (Norfisk) | Lachs · geräuchert | je 100-g-Pckg. | 3,29 EUR je 100 g (Grundpreis, keine Packung)
 Lidl | Deluxe Geräucherter Lachs (Sansibar) | Lachs · geräuchert | ASC Mit Pistazien Gekühlt. Je 100 g | 3,59 EUR je 100 g (Grundpreis, keine Packung)
@@ -342,7 +342,7 @@ PENNY | Thunfisch-Filets Naturale - ohne Öl (Saupiquet) | Thunfisch · Filet ·
 Lidl | Veganer Bio Mandeldrink (Vemondo) | Fleischersatz · Fleischersatz | ohne Zucker Je 1 l | 1,35 EUR je l (Grundpreis, keine Packung)
 PENNY | Traubensaft vegane (Paradiso) | Fleischersatz · Fleischersatz | Premium-Direktsaft, je 1 l | 1,39 EUR je l (Grundpreis, keine Packung)
 PENNY | Orangensaft vegan (Paradiso Fruchtsaft) | Fleischersatz · Fleischersatz | 2 Mit Fruchtfleisch, je 1 l | 2,19 EUR je l (Grundpreis, keine Packung)
-PENNY | Direktsaft Orange vegan (Penny Ready) | Fleischersatz · Fleischersatz | 3 Ohne Fruchtfleisch, zzgl. 0.25 Pfand, je 1  | 2,49 EUR je l (Grundpreis, keine Packung)
+PENNY | Direktsaft Orange vegan (Penny Ready) | Fleischersatz · Fleischersatz | 3 Mit Fruchtfleisch, zzgl. 0.25 Pfand, je 1 l | 2,49 EUR je l (Grundpreis, keine Packung)
 Kaufland | Sahnejoghurt (Zott) | Fleischersatz · Fleischersatz | oder Pure Joy Joghurt bzw. veganes Dessert, v | 0,39 EUR für 140 g = 2,79 EUR/kg | erst ab Freitag
 Lidl | Aceto Balsamico vegan (Acentino) | Fleischersatz · Fleischersatz | oder Condimento Versch. Sorten. Je 500 ml | 1,49 EUR für 500 ml = 2,98 EUR/l | erst ab Dienstag
 Netto Marken-Discount | Pflanzenmargarine Vegan (vehappy) | Fleischersatz · Fleischersatz | 500 g | 1,49 EUR für 500 g = 2,98 EUR/kg
@@ -491,7 +491,7 @@ PENNY | Mediterraner Pflücksalat (Marktliebe) | Salat | Deutscher je 125-g-Scha
 ALDI Nord | Salat- / Snackwürfel (Lyttos) | Salat · Fertiggericht | Ohne Öl, verschiedene Sorten und Gewichte, So | 1,99 EUR für 150 g = 13,27 EUR/kg | erst ab Donnerstag
 NORMA | Bio-Salate sortiert (Bio Sonne) | Salat | je 100 g | 1,39 EUR je 100 g (Grundpreis, keine Packung)
 ALDI Nord | Suppengemüse | Suppengemüse | Ursprungsland: siehe Etikett, 800-g-Schale | 1,29 EUR für 801 g = 1,61 EUR/kg
-Kaufland | Rispentomaten | Tomaten | Niederl./türk. Rispentomaten, lose Kl. I je k | 1,99 EUR je kg (Grundpreis, keine Packung)
+Kaufland | Rispentomaten | Tomaten | Niederl./türk. , lose Kl. I je kg | 1,99 EUR je kg (Grundpreis, keine Packung)
 Netto Marken-Discount | Rispentomaten | Tomaten | 1 kg Niederlande/Spanien, Kl. I | 2,22 EUR je kg (Grundpreis, keine Packung)
 ALDI Nord | Cherrydatteltomaten | Tomaten | Klasse 1, Marokko, Niederlande, Spanien, Tune | 0,77 EUR für 250 g = 3,08 EUR/kg | erst ab Donnerstag
 Kaufland | Tomaten Ketchup (Heinz) | Tomaten | Curry-, Hot-Chilli-Ketchup, Gewürzgurken-Gesc | 1,69 EUR für 500 ml = 3,38 EUR/l | erst ab Donnerstag
@@ -605,7 +605,7 @@ NORMA | Käsekrainer XXL (St. Alpine/Schirnhofer) | Käse | Im Aktionskühlregal
 PENNY | Frischkäse (Bresso) | Käse | Versch. Sorten, je 150 g oder Portionen je 8  | 1,29 EUR für 150 g = 8,60 EUR/kg
 Lidl | Mozzarella (Galbani) | Käse | Tris Gekühlt. Je 375 g 3er-Pack | 3,33 EUR für 375 g = 8,88 EUR/kg | erst ab Donnerstag
 nahkauf | Butterkäse (Bauer) | Käse | halbf. Schnittkäse, 45% Fett i.Tr., je 100 g | 0,89 EUR je 100 g (Grundpreis, keine Packung)
-REWE | Butterkäse (Bauer) | Käse | halbfester Schnittkäse, 45% Fett i.Tr., je 10 | 0,89 EUR je 100 g (Grundpreis, keine Packung)
+REWE | Butterkäse (Bauer) | Käse | halbf. Schnittkäse, 45% Fett i.Tr., je 100 g | 0,89 EUR je 100 g (Grundpreis, keine Packung)
 Netto Marken-Discount | Käse (Leerdammer) | Käse | HINWEIS: MIT NETTO PLUS APP 1.11 € 125 g – 14 | 1,29 EUR für 140 g = 9,21 EUR/kg (nur mit Kunden-App)
 Kaufland | Butterkäse (Meggle) | Käse | oder Hartkäse in Scheiben, versch. Sorten, 45 | 1,39 EUR für 150 g = 9,27 EUR/kg
 ALDI Nord | Käse für den Ofen XXL (Milsani) | Käse | Weichkäsespezialität, verschiedene Sorten, So | 2,99 EUR für 320 g = 9,34 EUR/kg
@@ -704,7 +704,7 @@ ALDI Nord | Joghurt mit der Ecke (Müller) | Quark/Joghurt | Verschiedene Sorten
 REWE | Froop Joghurt (Müller) | Quark/Joghurt | versch. Sorten, je 150-g-Becher | 0,39 EUR für 150 g = 2,60 EUR/kg
 Kaufland | Quark Genuss (Exquisa) | Quark/Joghurt | nur 0,2% Fett, versch. Sorten, gekühlt  je  5 | 1,49 EUR für 500 g = 2,98 EUR/kg
 Lidl | Quark-Traum (Milbona) | Quark/Joghurt | Versch. Sorten. Gekühlt. 0,2 % Fett. Je 500 g | 1,49 EUR für 500 g = 2,98 EUR/kg
-ALDI Nord | Cremig & Quarkig (Weihenstephan) | Quark/Joghurt | Verschiedene Sorten, Sorten: Bourbon-Vanille, | 1,69 EUR für 500 g = 3,38 EUR/kg
+ALDI Nord | Cremig & Quarkig (Weihenstephan) | Quark/Joghurt | Verschiedene Sorten, Sorten: Himbeere, Erdbee | 1,69 EUR für 500 g = 3,38 EUR/kg
 Kaufland | Sour Cream Quark (Sachsenland) | Quark/Joghurt | versch. Sorten, 10 - 40 % Fett i. Tr., gekühl | 0,69 EUR für 200 g = 3,45 EUR/kg
 Netto Marken-Discount | Skyr to go (Müller) | Quark/Joghurt | gekühlt, versch. Sorten 330 g zzgl. Pfand 0.2 | 1,29 EUR für 330 g = 3,91 EUR/kg | erst ab Donnerstag
 Netto Marken-Discount | Feinjoghurt (Mövenpick) | Quark/Joghurt | oder Sahnepudding 150 g gekühlt, versch. Sort | 0,69 EUR für 150 g = 4,60 EUR/kg
@@ -725,7 +725,7 @@ Lidl | Schlagsahne (Milbona) | Sahne | laktosefrei Mind. 30 % Fett. Je 200 g | 0
 REWE | Schlagsahne (Weihenstephan) | Sahne | 32% Fett, je 500-g-Pckg. | 2,49 EUR für 500 g = 4,98 EUR/kg
 PENNY | Sahnemeerrettich (Würz&Co) | Sahne | je 185 g | 0,99 EUR für 185 g = 5,35 EUR/kg
 REWE | Sahnemeerrettich (ja!) | Sahne | je 185-g-Glas | 0,99 EUR für 185 g = 5,35 EUR/kg | erst ab Dienstag
-REWE | Crème fraîche (Rewe Bio) | Sahne | Naturland je 150-g-Becher | 0,85 EUR für 150 g = 5,67 EUR/kg
+REWE | Crème fraîche (Rewe Bio) | Sahne | je 150-g-Becher | 0,85 EUR für 150 g = 5,67 EUR/kg
 Lidl | Sprühsahne (Milbona) | Sahne | Versch. Sorten. Je 250/255 g | 1,69 EUR für 250 g = 6,76 EUR/kg | erst ab Donnerstag
 Kaufland | Sprühsahne (K-Classic) | Sahne | mind. 30 % Fett je 250-ml-Dose | 1,79 EUR für 250 ml = 7,16 EUR/l
 Kaufland | Bayerischer Meerrettich Alpensahne (Schamel) | Sahne | je 135-g-Glas | 1,49 EUR für 135 g = 11,04 EUR/kg
@@ -787,7 +787,7 @@ PENNY | Spaghetti (San Fabio) | Nudeln | Zu 100% aus Hartweizen, je 500 g | 0,59
 REWE | Fusilli (ja!) | Nudeln | je 500-g-Btl. | 0,59 EUR für 500 g = 1,18 EUR/kg | erst ab Dienstag
 REWE | Nudeln (ja!) | Nudeln | versch. Sorten, je 500-g-Btl. | 0,59 EUR für 500 g = 1,18 EUR/kg | erst ab Dienstag
 Lidl | Pasta (Delverde) | Nudeln | Versch. Sorten. Je 500 g | 0,65 EUR für 500 g = 1,30 EUR/kg | erst ab Freitag
-Kaufland | Pasta Classic (Barilla) | Nudeln | HINWEIS: MIT KAUFLAND CARD XTRA 0.69 € aus Ha | 0,79 EUR für 500 g = 1,58 EUR/kg (nur mit Kunden-App)
+Kaufland | Pasta Classic (Barilla) | Nudeln | HINWEIS: MIT KAUFLAND CARD XTRA 0.69 €  versc | 0,79 EUR für 500 g = 1,58 EUR/kg (nur mit Kunden-App)
 Lidl | Lasagne (Combino) | Nudeln | Je 500 g | 0,99 EUR für 500 g = 1,98 EUR/kg | erst ab Dienstag
 PENNY | Lasagne al Bronzo (San Fabio) | Nudeln | Zu 100% aus Hartweizen, je 500 g | 0,99 EUR für 500 g = 1,98 EUR/kg
 nahkauf | Pasta (De Cecco) | Nudeln | HINWEIS: MIT APP 0,10 € REWE BONUS versch. Au | 1,11 EUR für 500 g = 2,22 EUR/kg (nur mit Kunden-App)
@@ -809,7 +809,7 @@ Netto Marken-Discount | Spätzle (Lieblings) | Nudeln | 500 g gekühlt, versch. 
 PENNY | Spaghetti (Haribo) | Nudeln | oder Balla Stixx Versch. Sorten, je 200 g | 1,29 EUR für 200 g = 6,45 EUR/kg | erst ab Donnerstag
 REWE | Spaghetteria Pasta Spinaci Käse (Knorr) | Nudeln | je 178-g-Btl. | 1,49 EUR für 178 g = 8,37 EUR/kg
 Lidl | Feinste Mini Maultaschen (Deluxe) | Nudeln | Versch. Sorten. Gekühlt. Je 250 g | 2,49 EUR für 250 g = 9,96 EUR/kg
-REWE | ‎Fix Spaghetti Bolognese (Maggi) | Nudeln | je 36-g-Btl. oder Buchstaben Suppe ausreichen | 0,39 EUR für 36 g = 10,83 EUR/kg
+REWE | ‎Fix Spaghetti Bolognese (Maggi) | Nudeln | je 36-g-Btl. oder Buchstabensuppe ausreichend | 0,39 EUR für 36 g = 10,83 EUR/kg
 Netto Marken-Discount | Gefüllte Pasta (Bel Canto) | Nudeln | gekühlt, versch. Sorten 250 g | 2,99 EUR für 250 g = 11,96 EUR/kg
 REWE | Bibimmyeon Nudeln Carbonara (CHOI’S) | Nudeln | je 127-g-Becher | 1,69 EUR für 127 g = 13,31 EUR/kg
 REWE | Pasta Pot (Knorr) | Nudeln | Brokkoli & Käse, je 62-g-Becher | 0,99 EUR für 62 g = 15,97 EUR/kg
