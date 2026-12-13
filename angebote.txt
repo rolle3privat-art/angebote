@@ -1,5 +1,5 @@
 SUPERMARKT-ANGEBOTE 14.12.2026 bis 20.12.2026
-Stand: 13.12.2026 08:30 | 710 Angebote zum Kochen
+Stand: 13.12.2026 12:00 | 710 Angebote zum Kochen
 WOCHENSTART: 2026-12-14
 VOLLSTÄNDIG: nein – diese Läden haben die neue Woche noch nicht veröffentlicht: Kaufland
 LÄDEN: Netto Marken-Discount 156 | REWE 134 | ALDI Nord 122 | Lidl 117 | PENNY 109 | NORMA 43 | nahkauf 27 | Kaufland 2
@@ -129,7 +129,7 @@ Im Aufsteller, 1,25-L-Flasche | 0,79 EUR für 1254 ml = 0,63 EUR/l | 43 % unter 
 Netto Marken-Discount | Entenleberpaté | Ente · unsicher | 80 g versch. Sorten | 1,99 EUR für 80 g = 24,88 EUR/kg
 ALDI Nord | Entenbrustfilet (Gourmet Finest Cuisine) | Ente · Brust · mariniert | Mit Haut, mit Cranberry-Sauce, flüssig gewürz | 4,99 EUR für 350 g = 14,26 EUR/kg
 nahkauf | Bonas Kaustangen mit Huhn (Vitakraft) | Ente · Brust · natur · unsicher | HINWEIS: MIT APP 0,10 € REWE BONUS oder Filet | 1,89 EUR für 80 g = 23,63 EUR/kg (nur mit Kunden-App)
-REWE | Bonas Kaustangen mit Huhn (Vitakraft) | Ente · Brust · natur · unsicher | HINWEIS: MIT APP 0,10 € REWE BONUS  mit Huhn  | 1,89 EUR für 80 g = 23,63 EUR/kg (nur mit Kunden-App)
+REWE | Bonas Kaustangen mit Huhn (Vitakraft) | Ente · Brust · natur · unsicher | HINWEIS: MIT APP 0,10 € REWE BONUS oder Filet | 1,89 EUR für 80 g = 23,63 EUR/kg (nur mit Kunden-App)
 Netto Marken-Discount | Entenbrustfilet (Greisinger) | Ente · Brust · geräuchert | oder Gänsebrustfilet heiß über Buchenholz ger | 1,99 EUR für 60 g = 33,17 EUR/kg | erst ab Donnerstag
 ALDI Nord | Junge Ente (Gourmet Finest Cuisine) | Ente · ganzes Tier · natur | Frisch, gewürzt, mit Apfel-Zimt-Füllung, für | 6,99 EUR für 1000 g = 6,99 EUR/kg
 REWE | Gänseschmalz (Laru) | Gans · unsicher | je 130-g-Becher oder Griebenschmalz je 150-g- | 1,59 EUR für 130 g = 12,23 EUR/kg
@@ -217,7 +217,7 @@ Lidl | Roastbeef (Deluxe) | Rind · Roastbeef · natur | Am Stück. Vom irischen
 Netto Marken-Discount | Rinder-Rouladen | Rind · Roulade · natur | pro 100 g küchenfertig, aus der Keule, ca. 1  | 1,49 EUR je 100 g (Grundpreis, keine Packung)
 PENNY | Rinder-Rouladen (Mühlenhof) | Rind · Roulade · natur | Ausgerollt, vom Jungbullen, zum Selbstfüllen, | 6,99 EUR für 450 g = 15,53 EUR/kg
 nahkauf | Rinder-Rouladen | Rind · Roulade · natur | Jungbullenfleisch aus der Keule, SB-verpackt, | 17,90 EUR je kg (Grundpreis, keine Packung)
-REWE | Rinder Rouladen (Willms) | Rind · Roulade · natur | Jungbullenfleisch aus der Keule, SB-Verpackt, | 17,90 EUR je kg (Grundpreis, keine Packung)
+REWE | Rinder Rouladen (Willms) | Rind · Roulade · natur | Jungbullenfleisch aus der Keule, SB-verpackt, | 17,90 EUR je kg (Grundpreis, keine Packung)
 REWE | Rinder-Rouladen (Metzgerei Black Premium) | Rind · Roulade · natur | Rinder-Braten oder Rinder-Gulasch aus der Keu | 1,79 EUR je 100 g (Grundpreis, keine Packung)
 REWE | Marinierte Rinder-Rouladen (Rewe) | Rind · Roulade · mariniert | nach Hausfrauen-Art mit Bauchspeck und Gurken | 1,89 EUR je 100 g (Grundpreis, keine Packung)
 Lidl | Rinder-Minutensteaks (Metzgerfrisch) | Rind · Steak · natur | HINWEIS: MIT LIDL PLUS APP Vom Jungbullen. Kü | 4,99 EUR für 320 g = 15,59 EUR/kg (nur mit Kunden-App)
@@ -423,7 +423,7 @@ PENNY | Salat (Schwarzbach Feinkost) | Salat | Versch. Sorten, je 500 g | 1,99 E
 Netto Marken-Discount | Bohnensalat (Beste Ernte) | Salat | 300 g | 1,49 EUR für 300 g = 4,97 EUR/kg
 Netto Marken-Discount | Omas Nudelsalat (Kühlmann) | Salat | oder Kartoffelsalat gekühlt, versch. Sorten 4 | 1,99 EUR für 400 g = 4,97 EUR/kg | erst ab Donnerstag
 nahkauf | Meistersalate (Popp) | Salat | HINWEIS: MIT APP 0,10 € REWE BONUS versch. So | 1,79 EUR für 200 g = 8,95 EUR/kg (nur mit Kunden-App)
-REWE | Meistersalate (Popp) | Salat | HINWEIS: MIT APP 0,10 € REWE BONUS versch. So | 1,79 EUR für 200 g = 8,95 EUR/kg (nur mit Kunden-App)
+REWE | Meistersalate (Popp) | Salat | HINWEIS: MIT APP 0,10 € REWE BONUS oder Farme | 1,79 EUR für 200 g = 8,95 EUR/kg (nur mit Kunden-App)
 ALDI Nord | Salat- / Snackwürfel (Lyttos) | Salat · Fertiggericht | Ohne Öl, verschiedene Sorten und Gewichte, So | 1,99 EUR für 150 g = 13,27 EUR/kg | nur bis Mittwoch
 Netto Marken-Discount | Feinkostsalate (Lieblings) | Salat | 125 g gekühlt, versch. Sorten | 1,99 EUR für 125 g = 15,92 EUR/kg
 Netto Marken-Discount | Suppengemüse | Suppengemüse | 750 g | 1,49 EUR für 749 g = 1,99 EUR/kg | erst ab Donnerstag
@@ -528,7 +528,6 @@ Lidl | Bio Käse am Stück (Milbona) | Käse | HINWEIS: MIT LIDL PLUS APP, BIOLA
 ALDI Nord | Reibekäse (Kerrygold) | Käse | Verschiedene Sorten, Sorten: Reibekäse Chedda | 1,49 EUR für 150 g = 9,93 EUR/kg | nur bis Mittwoch
 PENNY | Bio Käsestücke (Naturgut) | Käse | HINWEIS: MIT PENNY APP Versch. Sorten, je 200 | 1,99 EUR für 200 g = 9,95 EUR/kg (nur mit Kunden-App)
 PENNY | Bio Reibekäse (Naturgut) | Käse | Versch. Sorten, je 150 g Naturland | 1,59 EUR für 150 g = 10,60 EUR/kg
-PENNY | Käsescheiben (Leerdammer) | Käse | HINWEIS: MIT PENNY APP 1.29 € Käse-Trio, je 1 | 1,49 EUR für 140 g = 10,64 EUR/kg (nur mit Kunden-App)
 NORMA | Käse (Grünländer) | Käse | Aus unserem Sortiment, Im Kühlregal, je 156 g | 1,69 EUR für 156 g = 10,83 EUR/kg
 ALDI Nord | Raclette-Käse (Gourmet Finest Cuisine) | Käse | Verschiedene Sorten, Sorten: Pfeffer, Chili,  | 2,19 EUR für 200 g = 10,95 EUR/kg | erst ab Donnerstag
 Lidl | Hirtenkäse (Patros) | Käse | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Ge | 1,99 EUR für 180 g = 11,06 EUR/kg (nur mit Kunden-App)
@@ -538,6 +537,7 @@ ALDI Nord | Appenzeller Käse-Fondue (Gourmet Finest Cuisine) | Käse | Original
 ALDI Nord | Cheddar Scheiben (Kerrygold) | Käse | Extradicke Scheiben, verschiedene Sorten, Sor | 1,49 EUR für 130 g = 11,46 EUR/kg | nur bis Mittwoch
 Lidl | Schweizer Raclette Platte (Deluxe) | Käse | Pfeffer, Paprika und Natur. Gekühlt. Je 300 g | 3,49 EUR für 300 g = 11,63 EUR/kg
 PENNY | Camembert (Le Rustique) | Käse | 8 Portionen, je 240 g oder am Stück, je 250 g | 2,79 EUR für 240 g = 11,63 EUR/kg | erst ab Donnerstag
+PENNY | Käsescheiben (Leerdammer) | Käse | HINWEIS: MIT PENNY APP 1.29 €, Käse-Trio, je  | 1,49 EUR für 125 g = 11,92 EUR/kg (nur mit Kunden-App)
 ALDI Nord | Käsescheiben (Kerrygold) | Käse | Verschiedene Sorten und Gewichte, Sorten: Che | 1,49 EUR für 120 g = 12,42 EUR/kg | nur bis Mittwoch
 PENNY | Ofenkäse (Rougette) | Käse | Versch. Sorten, je 320 g | 3,99 EUR für 320 g = 12,47 EUR/kg
 PENNY | Brotring mit Camembert (Boboli) | Käse | je 315 g | 3,99 EUR für 315 g = 12,67 EUR/kg | erst ab Donnerstag
@@ -588,7 +588,7 @@ REWE | Allgäuer Limburger (St. Mang) | Käse · Weichkäse | Weichkäse, 40% Fe
 REWE | Cambozola (Käserei Champignon) | Käse · Weichkäse | oder Rougette Weichkäse, versch. Sorten, je 1 | 1,79 EUR je 100 g (Grundpreis, keine Packung)
 Netto Marken-Discount | H-Vollmilch (Gutes Land) | Milch | 12 x 1 l 3,5% Fett, Einzelpreis: 0.95 | 9,00 EUR für 12000 ml = 0,75 EUR/l | erst ab Samstag
 Lidl | Haltbare Milch (Bärenmarke) | Milch | 1,5/3,5 % Fett. Je 1 l | 0,79 EUR je l (Grundpreis, keine Packung) | erst ab Freitag
-ALDI Nord | Frische Milch (Weihenstephan) | Milch | 1,5 % Fett, 1-L-Packung | 0,95 EUR für 1000 g = 0,95 EUR/kg | erst ab Donnerstag
+ALDI Nord | Frische Milch (Weihenstephan) | Milch | 3,5 % Fett, 1-L-Packung | 0,95 EUR für 1000 ml = 0,95 EUR/l | erst ab Donnerstag
 ALDI Nord | Haltbare Landmilch (Landliebe) | Milch | 3,5 % Fett, 1-L-Packung | 0,99 EUR für 1000 ml = 0,99 EUR/l
 PENNY | Haltbare Milch (Weihenstephan) | Milch | 1,5% oder 3,5% Fett, je 1 l | 0,99 EUR je l (Grundpreis, keine Packung)
 ALDI Nord | Scheuermilch (Moc) | Milch | Citrus, Sorten: Kraftvolle Reinigung, Strahle | 0,75 EUR für 750 ml = 1,00 EUR/l
