@@ -1,8 +1,8 @@
 SUPERMARKT-ANGEBOTE 21.12.2026 bis 27.12.2026
-Stand: 19.12.2026 06:01 | 178 Angebote zum Kochen
+Stand: 19.12.2026 12:01 | 180 Angebote zum Kochen
 WOCHENSTART: 2026-12-21
 VOLLSTÄNDIG: nein – diese Läden haben die neue Woche noch nicht veröffentlicht: Kaufland, Netto Marken-Discount, REWE, PENNY
-LÄDEN: Lidl 113 | ALDI Nord 33 | NORMA 30 | Kaufland 2
+LÄDEN: Lidl 115 | ALDI Nord 33 | NORMA 30 | Kaufland 2
 ROTATION: Gruppe B (Kalenderwoche 52)
 
 Aufbau jeder Zeile: Laden | Produkt (Marke) | Grundzutat · Teilstück · Verarbeitung | Beschreibung | Preis
@@ -52,8 +52,8 @@ Nudeln | ALDI Nord | Penne Rigate No. 73 (Barilla) | Pasta, 1-kg-Packung | 1,39 
 Nudeln | ALDI Nord | Spaghetti No. 5 (Barilla) | Pasta, 1-kg-Packung | 1,39 EUR für 1000 g = 1,39 EUR/kg
 Zwiebeln | ALDI Nord | Silberzwiebeln (All Seasons) | Eingelegt, 370-ml-Glas | 0,79 EUR für 190 g = 4,16 EUR/kg
 Zwiebeln | Lidl | Silberzwiebeln (Let‘s Party) | Mixed Pickles Je 300 g | 1,29 EUR für 300 g = 4,30 EUR/kg
-Möhren | Lidl | Bio Mini Möhren | Ursprung: Dänemark Klasse I Je 200 g | 1,19 EUR für 200 g = 5,95 EUR/kg
-Tomaten | Lidl | Bio-Mini Romatomaten | Ursprung: Spanien Klasse I Je 350 g | 3,49 EUR für 350 g = 9,97 EUR/kg
+Tomaten | Lidl | Romatomaten | Ursprung: Spanien/Belgien Klasse I Je 500 g | 0,99 EUR für 500 g = 1,98 EUR/kg
+Tomaten | Lidl | Dattel-Cherrytomaten | Ursprung: Spanien/ Marokko/Türkei Klasse I Je 500 g | 1,35 EUR für 500 g = 2,70 EUR/kg
 Speiseöl | Lidl | Rapsöl (Rapsolia) | je 750 ml | 3,49 EUR für 751 ml = 4,65 EUR/l
 Sahne und Schmand | Lidl | Schlagsahne (Milbona) | HINWEIS: MIT LIDL PLUS APP Mind. 30 % Fett. Gekühlt. Je 200  | 0,69 EUR für 200 g = 3,45 EUR/kg (nur mit Kunden-App) | erst ab Mittwoch
 Quark und Joghurt | Lidl | Der Grosse Bauer Joghurt (Bauer) | Versch. Sorten. Gekühlt. Je 250/225 g | 0,35 EUR für 250 g = 1,40 EUR/kg
@@ -63,7 +63,7 @@ Käse | Lidl | Käsescheiben (Kerrygold) | Irische Versch. Sorten. Gekühlt. Je 
 Hackfleisch | Lidl | Hackfleisch Gemischt XXL (Metzgerfrisch) | Je 1,5 kg | 7,49 EUR für 1501 g = 4,99 EUR/kg
 Toast und Brot | Lidl | Brot XXL (Block House) | Versch. Sorten. Gekühlt. Je 250/254 g | 1,99 EUR für 250 g = 7,96 EUR/kg
 
-== BESONDERS GUTE PREISE (29) – die 29 besten ==
+== BESONDERS GUTE PREISE (34) – die 30 besten ==
 -49 % | Getränke | Lidl | Smoothies (True Fruits) | Versch. Sorten. Gekühlt. Je 0,75 l | 3,49 EUR für 751 ml = 4,65 EUR/l | 49 % unter dem üblichen Angebotspreis (2 frühere Wochen) | erst ab Mittwoch
 -41 % | Fleisch und Fisch | NORMA | Glücksschwein und Schornsteinfeger (Riegelein Confiserie) | je 30 g | 0,99 EUR für 1 Stk | 41 % unter dem Normalpreis laut Laden (1,69 €) | erst ab Mittwoch
 -40 % | Süßes und Knabbern | NORMA | Glücksbringer aus Marzipan (Günthart) | je 30 g | 1,79 EUR für 30 g = 59,67 EUR/kg | 40 % unter dem Normalpreis laut Laden (2,99 €) | erst ab Mittwoch
@@ -79,6 +79,7 @@ Toast und Brot | Lidl | Brot XXL (Block House) | Versch. Sorten. Gekühlt. Je 25
 -30 % | Getränke | NORMA | London Dry Gin mit gratis Schweppes Tonic (Bombay) | je 1,95 l,, zzgl. –,25 Pfand | 15,99 EUR für 1950 ml = 8,20 EUR/l | 30 % unter dem Normalpreis laut Laden (22,99 €)
 -30 % | Süßes und Knabbern | NORMA | Decor on Ice Waffelbecher (Debeukelaer) | je 60 g | 1,89 EUR für 60 g = 31,50 EUR/kg | 30 % unter dem Normalpreis laut Laden (2,69 €)
 -29 % | Tiefkühl | NORMA | Kuchenliebe (Coppenrath & Wiese) | In der Tiefkühltruhe, z.B. Käse-Kuchen je 1,25 kg | 4,99 EUR für 1251 g = 3,99 EUR/kg | 29 % unter dem Normalpreis laut Laden (6,99 €)
+-29 % | Obst und Gemüse | Lidl | Erdbeeren | Ursprung: Ägypten/ Griechenland Klasse I Je 250 g | 1,99 EUR für 250 g = 7,96 EUR/kg | 29 % unter dem üblichen Angebotspreis (3 frühere Wochen) | erst ab Mittwoch
 -28 % | Getränke | Lidl | Pepsi Cola (Pepsi) | Koffeinhaltig. Je 1,25 l zzgl. 0.25 Pfand | 0,59 EUR für 1255 ml = 0,47 EUR/l | 28 % unter dem üblichen Angebotspreis (4 frühere Wochen), niedrigster Preis bisher
 -28 % | Süßes und Knabbern | NORMA | Saure Fruchtgummis (Sourpatch Kids) | je 160 g | 1,79 EUR für 160 g = 11,19 EUR/kg | 28 % unter dem Normalpreis laut Laden (2,49 €) | erst ab Mittwoch
 -27 % | Fleisch und Fisch | NORMA | Wild-Preiselbeeren (Odenwald) | je 390 g | 2,69 EUR für 390 g = 6,90 EUR/kg | 27 % unter dem Normalpreis laut Laden (3,69 €)
@@ -89,10 +90,10 @@ Toast und Brot | Lidl | Brot XXL (Block House) | Versch. Sorten. Gekühlt. Je 25
 -20 % | Getränke | Lidl | Cola (Coca-Cola) | oder Fanta/Sprite/ Mezzo Mix Versch. Sorten. Teilweise koffe | 0,79 EUR für 1254 ml = 0,63 EUR/l | 20 % unter dem üblichen Angebotspreis (5 frühere Wochen) | erst ab Mittwoch
 -20 % | Sonstiges | ALDI Nord | Konfitüre (Bonne Maman) | Verschiedene Sorten, Sorten: Aprikose, Erdbeer, Feige, Kirsc | 1,99 EUR für 370 g = 5,38 EUR/kg | 20 % unter dem üblichen Angebotspreis (3 frühere Wochen)
 -19 % | Süßes und Knabbern | Lidl | Eis (Mövenpick) | Je 800/850/ 900 ml | 1,49 EUR für 898 ml = 1,66 EUR/l | 19 % unter dem üblichen Angebotspreis (2 frühere Wochen)
+-19 % | Sonstiges | Lidl | Litschis | lose Ursprung: Madagaskar 100 g | 0,49 EUR für 100 g = 4,90 EUR/kg | 19 % unter dem üblichen Angebotspreis (2 frühere Wochen)
 -18 % | Süßes und Knabbern | Lidl | Kinder Schoko-Bons (Ferrero) | Je 200 g | 3,29 EUR für 200 g = 16,45 EUR/kg | 18 % unter dem üblichen Angebotspreis (3 frühere Wochen)
 -17 % | Fleisch und Fisch | Lidl | Hackfleisch Gemischt XXL (Metzgerfrisch) | Je 1,5 kg | 7,49 EUR für 1501 g = 4,99 EUR/kg | 17 % unter dem üblichen Angebotspreis (2 frühere Wochen)
--13 % | Getränke | Lidl | Sekt (Rotkäppchen) | Versch. Sorten. Je 0,75 l | 2,39 EUR für 749 ml = 3,19 EUR/l | 13 % unter dem üblichen Angebotspreis (3 frühere Wochen)
--3 % | Sonstiges | Lidl | Gold (Nescafé) | Versch. Sorten. Je 200 g | 5,79 EUR für 200 g = 28,95 EUR/kg | niedrigster Preis bisher (4 frühere Wochen)
+-15 % | Obst und Gemüse | Lidl | Feldsalat | HINWEIS: MIT LIDL PLUS APP Ursprung: Italien/Frankreich Klas | 0,95 EUR für 150 g = 6,33 EUR/kg (nur mit Kunden-App) | 15 % unter dem üblichen Angebotspreis (2 frühere Wochen)
 
 == FLEISCH UND GEFLÜGEL (39) ==
 NORMA | Frische bayerische Ente (wichmann-enten) | Ente · natur · unsicher | Im Kühlregal | 5,49 EUR für 1 Stk
@@ -151,42 +152,42 @@ NORMA | Norwegische Lachsfilets (Fjordkrone) | Lachs · Filet · natur | In der 
 ALDI Nord | Ganze Lachsforelle (Gourmet Finest Cuisine) | Lachs · ganzes Tier · Fertiggericht | Frisch, aus der Lüneburger Heide, ausgenommen | 9,99 EUR je kg (Grundpreis, keine Packung) | nur bis Mittwoch
 ALDI Nord | Thunfischfilets XXL (Golden Seafood) | Thunfisch · Filet/Stücke · Konserve | Verschiedene Sorten, Abtropfgewicht (ATG) 4 x | 4,44 EUR für 600 g = 7,40 EUR/kg | nur bis Mittwoch
 
-== WURST, SPECK, FLEISCHERSATZ (10) ==
-Lidl | Vegan Bio Apfelschorle (Solevita) | Fleischersatz · Fleischersatz | Versch. Sorten. Je 1 l zzgl. 0.25 Pfand | 1,29 EUR je l (Grundpreis, keine Packung) | nur bis Donnerstag
+== WURST, SPECK, FLEISCHERSATZ (6) ==
 Lidl | Herzhafte Salate Vegetarisch (Chef Select) | Fleischersatz · Fleischersatz | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Ge | 1,79 EUR je kg (Grundpreis, keine Packung) (nur mit Kunden-App) | nur bis Donnerstag
-Lidl | Vegane Bio Hafer Creme Cuisine (Vemondo) | Fleischersatz · Fleischersatz | Je 250 ml | 0,85 EUR für 250 ml = 3,40 EUR/l | nur bis Donnerstag
-Lidl | Bio Konfitüre Extra Vegan (Maribel) | Fleischersatz · Fleischersatz | Versch. Sorten. Je 260 g | 1,35 EUR für 260 g = 5,19 EUR/kg | nur bis Donnerstag
-Lidl | Bio Natives Kokosnussöl Vegan (Vita D'or) | Fleischersatz · Fleischersatz | Je 450 ml | 3,99 EUR für 450 ml = 8,87 EUR/l | nur bis Donnerstag
 Lidl | Guacamole Vegan (Deluxe) | Fleischersatz · Fleischersatz | Versch. Sorten. Gekühlt. Je 150 g | 1,99 EUR für 150 g = 13,27 EUR/kg | nur bis Donnerstag
 Lidl | Veganes (Rügenwalder Mühle) | Fleischersatz · Fleischersatz | HINWEIS: MIT LIDL PLUS APP Vegetarisches Sort | 2,49 EUR für 180 g = 13,83 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 Lidl | Bockwurst (Dulano) | Wurst · Würstchen · Wurst/Aufschnitt | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Ge | 2,79 EUR für 500 g = 5,58 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 NORMA | Bockwurst XXL (JBB) | Wurst · Würstchen · Wurst/Aufschnitt | Im Aktionskühlregal, je 850 g | 4,99 EUR für 850 g = 5,87 EUR/kg
 Lidl | Bockwurst (Dulano) | Wurst · Würstchen · Wurst/Aufschnitt | HINWEIS: MIT LIDL PLUS APP Gekühlt. Je 500 g  | 2,99 EUR für 500 g = 5,98 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 
-== GEMÜSE, KARTOFFELN, OBST (21) ==
-Lidl | Bananen | Bananen | Fairtrade, lose Ursprung: Kolumbien/ Ecuador, | 1,69 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
+== GEMÜSE, KARTOFFELN, OBST (25) ==
+Lidl | Trauben | Beeren/Trauben | Dunkle, kernlose Ursprung: Südafrika/ Brasili | 2,19 EUR für 500 g = 4,38 EUR/kg | nur bis Donnerstag
+Lidl | Erdbeeren | Beeren/Trauben | Ursprung: Ägypten/ Griechenland Klasse I Je 2 | 1,99 EUR für 250 g = 7,96 EUR/kg | erst ab Mittwoch | nur bis Donnerstag
+Lidl | Himbeeren | Beeren/Trauben | Ursprung: Marokko/Portugal Klasse I Je 125 g | 1,79 EUR für 125 g = 14,32 EUR/kg | nur bis Donnerstag
 Lidl | Gewürzgurken Auslese (Freshona) | Gurke | Je 720 ml; Abtropfgewicht: 360 g | 0,99 EUR für 360 g = 2,75 EUR/kg | nur bis Donnerstag
+Lidl | Bauerngurken | Gurke | Ursprung: Spanien/Marokko Klasse I Je 750 g | 2,49 EUR für 750 g = 3,32 EUR/kg | nur bis Donnerstag
 Lidl | Knusper Kroketten (Harvest Basket) | Kartoffeln · tiefgekühlt | Tiefgefroren. Je 1.5 kg, Standardpackung: 750 | 2,49 EUR für 1500 g = 1,66 EUR/kg | nur bis Donnerstag
+Lidl | Knusprige Kroketten (Max & Mila's World) | Kartoffeln | HINWEIS: MIT LIDL PLUS APP Alleinfuttermittel | 1,95 EUR je kg (Grundpreis, keine Packung) (nur mit Kunden-App) | nur bis Donnerstag
 ALDI Nord | Kartoffelsalat (Gourmet Finest Cuisine) | Kartoffeln | Verschiedene Sorten, Sorten: Mit Äpfeln, Cran | 2,29 EUR für 500 g = 4,58 EUR/kg | nur bis Mittwoch
 Lidl | Regionaler Kartoffelsalat (Chef Select) | Kartoffeln | Versch. Sorten. Gekühlt. Je 250 g | 1,29 EUR für 250 g = 5,16 EUR/kg | nur bis Donnerstag
-Lidl | Bio Mini Möhren | Möhren | Ursprung: Dänemark Klasse I Je 200 g | 1,19 EUR für 200 g = 5,95 EUR/kg | nur bis Donnerstag
 ALDI Nord | Champignons (All Seasons) | Pilze | 1. Wahl, in Scheiben, 3x200-g-Dose | 1,79 EUR für 345 g = 5,19 EUR/kg | nur bis Mittwoch
 NORMA | Champignons (Erntekrone) | Pilze | je 280 g, Abtr.-Gew. 170 g | 0,99 EUR für 170 g = 5,82 EUR/kg
 Lidl | Walter Popps Beilagensalat (Popp) | Salat | HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Ge | 1,49 EUR für 401 g = 3,72 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 NORMA | Delikatess Fleischsalat XXL (Excellent Buffet) | Salat | Im Kühlregal, je 480 g | 1,79 EUR für 480 g = 3,73 EUR/kg
 Lidl | Gemüsesalate (Chef Select) | Salat | Versch. Sorten. Gekühlt. Je 400 g | 1,59 EUR für 399 g = 3,98 EUR/kg | nur bis Donnerstag
 Lidl | Rohkostsalate (Chef Select) | Salat | Versch. Sorten. Gekühlt. Je 300/400 g | 1,49 EUR für 300 g = 4,97 EUR/kg | nur bis Donnerstag
-Lidl | Bio-Mini Romatomaten | Tomaten | Ursprung: Spanien Klasse I Je 350 g | 3,49 EUR für 350 g = 9,97 EUR/kg | nur bis Donnerstag
-Lidl | Bio-Zitronen | Zitrusfrüchte | Ursprung: Italien/ Spanien Klasse I Je Stück | 0,89 EUR für 1 Stk | nur bis Donnerstag
+Lidl | Feldsalat | Salat | HINWEIS: MIT LIDL PLUS APP Ursprung: Italien/ | 0,95 EUR für 150 g = 6,33 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
+Lidl | Romatomaten | Tomaten | Ursprung: Spanien/Belgien Klasse I Je 500 g | 0,99 EUR für 500 g = 1,98 EUR/kg | nur bis Donnerstag
+Lidl | Dattel-Cherrytomaten | Tomaten | Ursprung: Spanien/ Marokko/Türkei Klasse I Je | 1,35 EUR für 500 g = 2,70 EUR/kg | nur bis Donnerstag
+Lidl | Orangen | Zitrusfrüchte | Ursprung: Spanien/Italien Klasse I Je 2 kg | 1,88 EUR für 2000 g = 0,94 EUR/kg | erst ab Mittwoch | nur bis Donnerstag
 ALDI Nord | Orangen | Zitrusfrüchte | Klasse 1, Spanien, 2-kg-Netz | 1,99 EUR für 1990 g = 1,00 EUR/kg
-Lidl | Bio-Orangen | Zitrusfrüchte | Ursprung: Italien/ Spanien Klasse I Je 1 kg | 2,39 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
-Lidl | Mandarinen | Zitrusfrüchte | mit Blatt, Ursprung: Italien/Spanien Klasse I | 2,39 EUR für 749 g = 3,19 EUR/kg | nur bis Donnerstag
+Lidl | Zitronen | Zitrusfrüchte | Ursprung: Spanien/Italien Klasse I Je 500 g | 0,99 EUR für 500 g = 1,98 EUR/kg | nur bis Donnerstag
 Lidl | London Dry Gin Mandarine (Hampstead) | Zitrusfrüchte | Deutschland  40,0 % vol Je 0,7 l | 9,99 EUR für 700 ml = 14,27 EUR/l
 ALDI Nord | Silberzwiebeln (All Seasons) | Zwiebeln | Eingelegt, 370-ml-Glas | 0,79 EUR für 190 g = 4,16 EUR/kg | nur bis Mittwoch
 Lidl | Silberzwiebeln (Let‘s Party) | Zwiebeln | Mixed Pickles Je 300 g | 1,29 EUR für 300 g = 4,30 EUR/kg | nur bis Donnerstag
 Lidl | Apfeltasche (Lidl Backshop) | Äpfel | HINWEIS: MIT LIDL PLUS APP Je 3 Stück. Normal | 1,38 EUR für 3 Stk (nur mit Kunden-App) | nur bis Donnerstag
 
-== MILCH, KÄSE, EIER (39) ==
+== MILCH, KÄSE, EIER (38) ==
 Lidl | Butter (Weihenstephan) | Butter | Gekühlt. Je 250 g | 0,95 EUR für 250 g = 3,80 EUR/kg | erst ab Mittwoch | nur bis Donnerstag
 ALDI Nord | Meersalzbutter (Président) | Butter | Mit echten Meersalz-Körnern, 250-g-Becher | 2,49 EUR für 250 g = 9,96 EUR/kg | nur bis Mittwoch
 Lidl | Kräuterbutter Original (Meggle) | Butter | Gekühlt. Je 100 g | 1,49 EUR je 100 g (Grundpreis, keine Packung) | nur bis Donnerstag
@@ -209,7 +210,7 @@ ALDI Nord | Raclette-Käse (Gourmet Finest Cuisine) | Käse | Verschiedene Sorte
 Lidl | Raclette-Käse (Le Rustique) | Käse | HINWEIS: MIT LIDL PLUS APP 3.99, Versch. Sort | 4,44 EUR für 400 g = 11,10 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 Lidl | Schweizer Raclette Platte (Deluxe) | Käse | Pfeffer, Paprika und Natur. Gekühlt. Je 300 g | 3,49 EUR für 300 g = 11,63 EUR/kg | nur bis Donnerstag
 Lidl | Schafkäse (Gazi) | Käse | oder Ziegenkäse Mind. 50 % Fett i.Tr. In Salz | 4,99 EUR für 400 g = 12,47 EUR/kg | nur bis Donnerstag
-NORMA | Ofenkäse (Rougette) | Käse | Im Aktionsregal, je 320 g | 3,99 EUR für 320 g = 12,47 EUR/kg
+NORMA | Ofenkäse (Rougette) | Käse | Im Aktionsregal, je 320 g | 3,99 EUR für 320 g = 12,47 EUR/kg | erst ab Mittwoch
 Lidl | Käsescheiben (Kerrygold) | Käse | Irische Versch. Sorten. Gekühlt. Je 120/130 g | 1,59 EUR für 1 Stk | erst ab Mittwoch | nur bis Donnerstag
 Lidl | Ziegenkäse (Der grüne Altenburger) | Käse | Versch. Sorten. Gekühlt. Je 90/100/150 g | 2,39 EUR für 150 g = 15,93 EUR/kg | erst ab Mittwoch | nur bis Donnerstag
 Lidl | Ofen Raclette (Milbona) | Käse | Versch. Sorten. Gekühlt. Je 280 g | 4,49 EUR für 280 g = 16,04 EUR/kg | nur bis Donnerstag
@@ -233,11 +234,10 @@ Lidl | Waffelröllchen Milchcreme (Amicelli) | Milch | Je 200 g | 2,99 EUR für 
 Lidl | Kitchen Tools Induktions-Milchaufschäumer SIMAS 550 A1 (SilverCrest) | Milch | Details im Prospekt | 39,99 EUR für 1 Stk | nur bis Donnerstag
 Lidl | Milchaufschäumer SM 3588 (Severin) | Milch | Details im Prospekt | 39,99 EUR für 1 Stk | nur bis Donnerstag
 Lidl | Der Grosse Bauer Joghurt (Bauer) | Quark/Joghurt | Versch. Sorten. Gekühlt. Je 250/225 g | 0,35 EUR für 250 g = 1,40 EUR/kg | nur bis Donnerstag
-Lidl | Bio-Fruchtjoghurt (Milbona) | Quark/Joghurt | Bioland. Versch. Sorten. Gekühlt. Je 150 g | 0,59 EUR für 150 g = 3,93 EUR/kg | nur bis Donnerstag
 ALDI Nord | Scheiben mit Skyr (Géramont) | Quark/Joghurt | Französische halbfeste Schnittkäsezubereitung | 1,99 EUR für 150 g = 13,27 EUR/kg | nur bis Mittwoch
 Lidl | Schlagsahne (Milbona) | Sahne | HINWEIS: MIT LIDL PLUS APP Mind. 30 % Fett. G | 0,69 EUR für 200 g = 3,45 EUR/kg (nur mit Kunden-App) | erst ab Mittwoch | nur bis Donnerstag
 
-== NUDELN, REIS, GRUNDZUTATEN (27) ==
+== NUDELN, REIS, GRUNDZUTATEN (29) ==
 Lidl | Bicolor Brioche Croissant (Deluxe) | Brot/Brötchen | Mit Himbeer füllung. Je Stück | 0,99 EUR für 1 Stk | nur bis Donnerstag
 Lidl | Bauernbaguette (Lidl Backshop) | Brot/Brötchen | HINWEIS: MIT LIDL PLUS APP Je 300 g. Normalpr | 0,59 EUR für 299 g = 1,97 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 NORMA | Weizen-Brötchen (Goldblume) | Brot/Brötchen | In der Tiefkühltruhe, je 540 g | 1,29 EUR für 540 g = 2,39 EUR/kg
@@ -250,12 +250,14 @@ ALDI Nord | Fusilli No. 98 (Barilla) | Nudeln | Pasta, 1-kg-Packung | 1,39 EUR f
 ALDI Nord | Penne Rigate No. 73 (Barilla) | Nudeln | Pasta, 1-kg-Packung | 1,39 EUR für 1000 g = 1,39 EUR/kg | nur bis Mittwoch
 ALDI Nord | Spaghetti No. 5 (Barilla) | Nudeln | Pasta, 1-kg-Packung | 1,39 EUR für 1000 g = 1,39 EUR/kg | nur bis Mittwoch
 Lidl | Maultaschen (Bürger) | Nudeln | HINWEIS: MIT LIDL PLUS APP  Versch. Sorten. G | 1,69 EUR für 300 g = 5,63 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
+Lidl | Walnüsse | Nüsse | Grenoble, lose Ursprung: Frankreich Klasse I  | 0,79 EUR für 100 g = 7,90 EUR/kg | nur bis Donnerstag
 NORMA | Haselnuss-Schnitten Minis (Excelsior) | Nüsse | je 200 g | 1,79 EUR für 200 g = 8,95 EUR/kg
 Lidl | Nussklasse (Ritter Sport) | Nüsse | HINWEIS: MIT LIDL PLUS APP oder Kakaoklasse V | 1,69 EUR je 100 g (Grundpreis, keine Packung) (nur mit Kunden-App) | erst ab Mittwoch | nur bis Donnerstag
 NORMA | Mandelgebäck (Delicia) | Nüsse | je 100 g | 2,29 EUR je 100 g (Grundpreis, keine Packung)
 Lidl | Ristorante Pizza (Dr. Oetker) | Pizza · tiefgekühlt | HINWEIS: MIT LIDL PLUS APP 3.79 € Versch. Sor | 3,99 EUR für 640 g = 6,23 EUR/kg (nur mit Kunden-App) | erst ab Mittwoch | nur bis Donnerstag
 Lidl | Air Fryer Pizza (Fryzza) | Pizza · tiefgekühlt | Versch. Sorten. Tiefgefroren. Je 260/320/340  | 2,99 EUR für 260 g = 11,50 EUR/kg | nur bis Donnerstag
 Lidl | Milch Reis (Müller) | Reis | Versch. Sorten. Gekühlt. Je 200 g | 0,44 EUR für 200 g = 2,20 EUR/kg | erst ab Mittwoch | nur bis Donnerstag
+Lidl | Herzhafte Filets in Sauce (Max & Mila's World) | Soße/Würze | HINWEIS: MIT LIDL PLUS APP Alleinfuttermittel | 2,99 EUR für 1020 g = 2,93 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 ALDI Nord | Sauce Hollandaise (Delikato) | Soße/Würze | Verschiedene Sorten, Sorten: 8 % Butter, Légè | 1,19 EUR für 340 g = 3,50 EUR/kg | nur bis Mittwoch
 ALDI Nord | Schlemmersauce (Knorr) | Soße/Würze | Verschiedene Sorten, Sorten: Chili, Cocktail, | 0,99 EUR für 250 ml = 3,96 EUR/l | nur bis Mittwoch
 Lidl | Gewürzketchup (Hela) | Soße/Würze | Versch. Sorten. Je 300 ml | 1,49 EUR für 300 ml = 4,97 EUR/l | nur bis Donnerstag
@@ -266,9 +268,10 @@ Lidl | Elektrisches Fondue SFE 1500 E5 (SilverCrest) | Soße/Würze | Details im
 Lidl | Gewürzmühlen (Kotanyi) | Soße/Würze | Versch. Sorten. Je 20/33/35/36/ 45/48/50/88/9 | 1,79 EUR für 92 g = 19,46 EUR/kg | nur bis Donnerstag
 Lidl | Rapsöl (Rapsolia) | Öl | je 750 ml | 3,49 EUR für 751 ml = 4,65 EUR/l | nur bis Donnerstag
 
-== SONSTIGES (28) ==
+== SONSTIGES (29) ==
+Lidl | Petersilie | unsicher | HINWEIS: MIT LIDL PLUS APP 1.19 Ursprung: Deu | 1,19 EUR für 1293 g = 0,92 EUR/kg (nur mit Kunden-App) | erst ab Mittwoch | nur bis Donnerstag
 Lidl | Kidney Bohnen (Freshona) | unsicher | Je 425 ml; Abtropfgewicht: 360 g | 0,55 EUR für 359 g = 1,53 EUR/kg | nur bis Donnerstag
-Lidl | Honigmelone | unsicher | Ursprung: Brasilien/Costa Rica Klasse I, kg | 1,99 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
+Lidl | Galiamelone | unsicher | Ursprung: Brasilien/ Costa Rica Klasse I kg | 1,99 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 Lidl | Schoko-Vanille Hörnchen XXL (Bon Gelati) | tiefgekühlt · unsicher | Tiefgefroren. Je 8x 120 ml | 2,29 EUR für 958 ml = 2,39 EUR/l | nur bis Donnerstag
 ALDI Nord | Gemüse-Mix (Gourmet Finest Cuisine) | unsicher | Küchenfertig, verschiedene Sorten, Sorten: Fe | 1,99 EUR für 751 g = 2,65 EUR/kg | nur bis Mittwoch
 Lidl | Maiskölbchen (Let‘s Party) | unsicher | Je 370 ml | 0,99 EUR für 369 ml = 2,68 EUR/l | nur bis Donnerstag
@@ -276,6 +279,7 @@ Lidl | Sonnenmais natursüß (Freshona) | unsicher | Je 425 ml; Abtropfgewicht: 
 Lidl | Ananas-Scheiben (Freshona) | unsicher | Im eigenen Saft. Je 850 ml Abtropfgewicht: 49 | 1,59 EUR für 491 g = 3,24 EUR/kg | nur bis Donnerstag
 NORMA | Erdbeer Konfitüre Extra (Tante Klara) | unsicher | je 450 g | 1,59 EUR für 450 g = 3,53 EUR/kg
 NORMA | Dokumententasche mit Druckknopf 12er (Paperscrip) | unsicher | XXL-Büro- und Schreibtischzubehör | 3,99 EUR für 1 Stk
+Lidl | Nektarinen | unsicher | Ursprung: Chile/Südafrika Klasse I Je 500 g | 2,29 EUR für 500 g = 4,58 EUR/kg | nur bis Donnerstag
 ALDI Nord | Maiskölbchen (Asia Green Garden) | unsicher | Süß-sauer eingelegt, 370-ml-Glas | 0,89 EUR für 190 g = 4,68 EUR/kg | nur bis Mittwoch
 NORMA | Suppe in der Dose (Sonnen Bassermann) | unsicher | z.B. Gulaschsuppe je 382 ml | 1,99 EUR für 382 ml = 5,21 EUR/l
 ALDI Nord | Spargelabschnitte (All Seasons) | unsicher | Mit Köpfen, 314-ml-Glas | 0,99 EUR für 170 g = 5,82 EUR/kg | nur bis Mittwoch
@@ -284,6 +288,7 @@ Lidl | Momente Mousse (Dr. Oetker) | unsicher | Versch. Sorten. Gekühlt. Je 100
 ALDI Nord | Ingwer-Shots (Hitchcock) | unsicher | 100 % Saft, fruchtig-scharf, verschiedene Sor | 3,49 EUR für 500 ml = 6,98 EUR/l | nur bis Mittwoch
 NORMA | Biedermeierstrauß "Weihnachten" | unsicher |  | 6,99 EUR für 1 Stk | erst ab Mittwoch
 NORMA | Fleisch-Sticks (Roy) | unsicher | je 16 x 11 g | 1,69 EUR für 176 g = 9,60 EUR/kg
+Lidl | Medjoul Datteln | unsicher | l Ursprung: Marokko/ Ägypten/ Jordanien Klass | 9,99 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 NORMA | Feine Filets (Cat Bonbon Premium Gourmet) | unsicher | je 3 x 85 g | 2,65 EUR für 255 g = 10,39 EUR/kg
 NORMA | Antipasti XXL (Perla TABLE FOODS) | unsicher | Im Aktionskühlregal, je 300 g | 3,49 EUR für 300 g = 11,63 EUR/kg
 Lidl | Olivenvariationen (Deluxe) | unsicher | Versch. Sorten. Gekühlt. Je 150 g | 1,79 EUR für 150 g = 11,93 EUR/kg | nur bis Donnerstag
@@ -291,10 +296,8 @@ Lidl | Antipasti (Chef Select) | unsicher | Versch. Sorten. Gekühlt. Je 150 g |
 Lidl | Antipasticreme (Chef Select) | unsicher | Versch. Sorten. Gekühlt. Je 150 g | 2,09 EUR für 150 g = 13,93 EUR/kg | nur bis Donnerstag
 ALDI Nord | Feinster Bacon XXL (Handl Tyrol) | unsicher | Ideal zum Frühstück, Sorten: Ideale Scheibend | 2,29 EUR für 150 g = 15,27 EUR/kg | nur bis Mittwoch
 ALDI Nord | Kaninchen-Rollbraten (Gourmet Finest Cuisine) | unsicher | Aus dem Rücken, gewürzt, mit Rosmarinzweig, i | 9,99 EUR für 450 g = 22,20 EUR/kg | nur bis Mittwoch
-Lidl | Bio Pfeffer (Kania) | unsicher | oder Meersalz Pfeffer in versch. Sorten. Je 7 | 2,35 EUR für 70 g = 33,57 EUR/kg | nur bis Donnerstag
 Kaufland | Mein kleiner Affe Mango (Little Live Pets) | unsicher | Details im Prospekt | 34,99 EUR für 1 Stk | nur bis Donnerstag
 ALDI Nord | Kinder Überraschungsei (Ferrero) | unsicher | Mit Paw Patrol Figur, Sorten: 11 verschiedene | 3,99 EUR für 80 g = 49,88 EUR/kg | nur bis Mittwoch
-Lidl | Petersilien | Kräuter | Ursprung: Deutschland/Niederlande Klasse I Je | 1,49 EUR für 1 Stk | nur bis Donnerstag
 
 == FIX-TÜTEN IM ANGEBOT (0) – Preis je Tüte ==
 Diese Woche keine Fix-Tüten im Angebot.
