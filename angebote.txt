@@ -1,5 +1,5 @@
 SUPERMARKT-ANGEBOTE 21.12.2026 bis 27.12.2026
-Stand: 20.12.2026 06:00 | 701 Angebote zum Kochen
+Stand: 20.12.2026 07:30 | 701 Angebote zum Kochen
 WOCHENSTART: 2026-12-21
 VOLLSTÄNDIG: nein – diese Läden haben die neue Woche noch nicht veröffentlicht: Kaufland
 LÄDEN: REWE 153 | ALDI Nord 122 | Lidl 115 | Netto Marken-Discount 115 | PENNY 114 | nahkauf 47 | NORMA 33 | Kaufland 2
@@ -404,8 +404,8 @@ REWE | Kartoffelsalat (Rewe) | Kartoffeln · Fertiggericht | fix und fertig, je 
 ALDI Nord | Rotkohl | Kohl | Lose Ware, Klasse 1, Deutschland, kg-Preis | 0,69 EUR je kg (Grundpreis, keine Packung)
 Netto Marken-Discount | Kohlrabi | Kohl | Stück Italien, Kl. I | 0,69 EUR für 1 Stk | nur bis Donnerstag
 nahkauf | Rotkohl | Kohl | Kl. I, je kg | 0,77 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
-REWE | Rotkohl | Kohl | Kl. I, je 1 kg | 0,77 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 REWE | Rotkohl (Rewe Regional) | Kohl | Kl. I, je 1 kg | 0,77 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
+REWE | Rotkohl | Kohl | Kl. I, je 1 kg | 0,77 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 ALDI Nord | Rosenkohl | Kohl | Klasse 1, Niederlande, 750-g-Netz | 0,88 EUR für 752 g = 1,17 EUR/kg | erst ab Mittwoch
 ALDI Nord | Rotkohl (Hak) | Kohl | Mit Apfelstücken, 700-g-Glas | 1,19 EUR für 700 g = 1,70 EUR/kg | erst ab Mittwoch
 Netto Marken-Discount | Blumenkohl | Kohl | Stück Frankreich/Italien, Kl. I | 2,29 EUR für 1 Stk | nur bis Donnerstag
@@ -549,7 +549,7 @@ REWE | Mascarpone (Galbani) | Käse | 80% Fett i.Tr., je 500-g-Becher | 4,49 EUR
 Lidl | Raclette-Grill SRGA 350 C1 (SilverCrest) | Käse | Details im Prospekt | 8,99 EUR für 1 Stk | nur bis Donnerstag
 PENNY | Mozzarella-Sticks (Lindenhof) | Käse | je 300 g | 2,79 EUR für 300 g = 9,30 EUR/kg | nur bis Donnerstag
 REWE | Finello Reibekäse (Arla) | Käse | HINWEIS: MIT APP 0.10 € REWE BONUS versch. So | 1,49 EUR für 150 g = 9,93 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
-ALDI Nord | Käsescheiben XXL (Milram) | Käse | Verschiedene Sorten, Sorten: Rahmkäse, Müritz | 2,59 EUR für 260 g = 9,96 EUR/kg | erst ab Mittwoch
+ALDI Nord | Käsescheiben XXL (Milram) | Käse | Sorten: Burlander, Buttjer, Sylter, 260-g-Pac | 2,59 EUR für 260 g = 9,96 EUR/kg | erst ab Mittwoch
 Netto Marken-Discount | Raclette Scheiben (Gutes Land) | Käse | gekühlt 400 g | 3,99 EUR für 400 g = 9,97 EUR/kg | nur bis Donnerstag
 nahkauf | Käsescheiben (Grünländer) | Käse | HINWEIS: MIT APP 0,10 € REWE BONUS versch. So | 1,49 EUR für 140 g = 10,64 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 REWE | Käsescheiben (Grünländer) | Käse | HINWEIS: MIT APP 0.10 € REWE BONUS versch. So | 1,49 EUR für 140 g = 10,64 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
@@ -726,7 +726,7 @@ Lidl | Air Fryer Pizza (Fryzza) | Pizza · tiefgekühlt | Versch. Sorten. Tiefge
 REWE | Milch Reis (Müller) | Reis | versch. Sorten, je 200-g-Becher | 0,39 EUR für 200 g = 1,95 EUR/kg | nur bis Donnerstag
 Lidl | Milch Reis (Müller) | Reis | Versch. Sorten. Gekühlt. Je 200 g | 0,44 EUR für 200 g = 2,20 EUR/kg | erst ab Mittwoch | nur bis Donnerstag
 nahkauf | Fleur de Sel (Rewe Feine Welt) | Salz | feinstes handgeschöpftes Meersalz, je 130-g-G | 2,49 EUR für 130 g = 19,15 EUR/kg | nur bis Donnerstag
-REWE | Fleur de Sel (Rewe Feine Welt) | Salz | Handgeschöpftes Meersalz, je 130-g-Glas | 2,49 EUR für 130 g = 19,15 EUR/kg | nur bis Donnerstag
+REWE | Fleur de Sel (Rewe Feine Welt) | Salz | feinstes handgeschöpftes Meersalz, je 130-g-G | 2,49 EUR für 130 g = 19,15 EUR/kg | nur bis Donnerstag
 nahkauf | Feinschmecker Sauce (Knorr) | Soße/Würze | versch. Sorten, ausreichend für 250 ml, je Bt | 0,79 EUR für 1 Stk | nur bis Donnerstag
 REWE | Soße (Knorr) | Soße/Würze | versch. Sorten, ausreichend für 3 x 250 ml, j | 0,89 EUR für 748 ml = 1,19 EUR/l | nur bis Donnerstag
 PENNY | Delikatess Saucen (Maggi) | Soße/Würze | Versch. Sorten, je 2 x 275 ml | 0,89 EUR für 549 g = 1,62 EUR/kg | nur bis Donnerstag
@@ -746,7 +746,7 @@ Netto Marken-Discount | Gewürztraminer Qualitätswein | Soße/Würze | 0,75 l |
 Netto Marken-Discount | Delikatess Senf (Thomy) | Soße/Würze | mittelscharf 240 ml | 1,00 EUR für 240 ml = 4,17 EUR/l | nur bis Donnerstag
 nahkauf | Tomato-Ketchup (Heinz) | Soße/Würze | HINWEIS: MIT APP 0,10 € REWE BONUS oder Mayon | 1,79 EUR für 400 ml = 4,47 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
 PENNY | Snacksaucen (Heinz) | Soße/Würze · Fertiggericht | Versch. Sorten, je 400 ml | 1,79 EUR für 400 ml = 4,47 EUR/l | nur bis Donnerstag
-REWE | Tomato-Ketchup (Heinz) | Soße/Würze | HINWEIS: MIT APP 0.10 € REWE BONUS oder Mayon | 1,79 EUR für 400 ml = 4,47 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
+REWE | Tomato-Ketchup (Heinz) | Soße/Würze | HINWEIS: MIT APP 0,10 € REWE BONUS oder Mayon | 1,79 EUR für 400 ml = 4,47 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
 REWE | Delikatess Senf (Thomy) | Soße/Würze | mittelscharf, je 200-ml-Tube | 0,99 EUR für 200 ml = 4,95 EUR/l | nur bis Donnerstag
 REWE | Mittelscharfer Delikatess Senf (Thomy) | Soße/Würze | je 200-ml-Tube | 0,99 EUR für 200 ml = 4,95 EUR/l | nur bis Donnerstag
 Lidl | Gewürzketchup (Hela) | Soße/Würze | Versch. Sorten. Je 300 ml | 1,49 EUR für 300 ml = 4,97 EUR/l | nur bis Donnerstag
@@ -785,7 +785,7 @@ REWE | SunGold Kiwi (Zespri) | unsicher | Kl. I, je St. | 0,59 EUR für 1 Stk | 
 Lidl | Petersilie | unsicher | HINWEIS: MIT LIDL PLUS APP 1.19 Ursprung: Deu | 1,19 EUR für 1293 g = 0,92 EUR/kg (nur mit Kunden-App) | erst ab Mittwoch | nur bis Donnerstag
 REWE | Kosmonaut Helles alkoholfrei (Mauritius) | unsicher | oder Helles je 20 x 0,5-l-Fl.-Kasten zzgl. 3. | 9,99 EUR für 9990 ml = 1,00 EUR/l | nur bis Donnerstag
 nahkauf | Ananas Extra Sweet | unsicher | Kl. I, je 1 kg | 1,29 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
-REWE | Ananas Extra Sweet | unsicher | Extra Sweet Kl. I, je 1 kg | 1,29 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
+REWE | Ananas Extra Sweet | unsicher | Kl. I, je 1 kg | 1,29 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 Lidl | Kidney Bohnen (Freshona) | unsicher | Je 425 ml; Abtropfgewicht: 360 g | 0,55 EUR für 359 g = 1,53 EUR/kg | nur bis Donnerstag
 Lidl | Galiamelone | unsicher | Ursprung: Brasilien/ Costa Rica Klasse I kg | 1,99 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 Netto Marken-Discount | Honigmelone | unsicher | 1 kg Brasilien, Kl. I | 1,99 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
