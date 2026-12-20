@@ -1,8 +1,8 @@
 SUPERMARKT-ANGEBOTE 21.12.2026 bis 27.12.2026
-Stand: 20.12.2026 08:31 | 862 Angebote zum Kochen
+Stand: 20.12.2026 12:01 | 861 Angebote zum Kochen
 WOCHENSTART: 2026-12-21
 VOLLSTÄNDIG: ja
-LÄDEN: Kaufland 163 | REWE 153 | ALDI Nord 122 | Lidl 115 | Netto Marken-Discount 115 | PENNY 114 | nahkauf 47 | NORMA 33
+LÄDEN: Kaufland 162 | REWE 153 | ALDI Nord 122 | Lidl 115 | Netto Marken-Discount 115 | PENNY 114 | nahkauf 47 | NORMA 33
 ROTATION: Gruppe B (Kalenderwoche 52)
 
 Aufbau jeder Zeile: Laden | Produkt (Marke) | Grundzutat · Teilstück · Verarbeitung | Beschreibung | Preis
@@ -43,10 +43,10 @@ Pizza Margherita - nach italienischer Art von ugl82 | noch keine Sterne | noch n
 Rinderrouladen im Bräter von Katja242 | noch keine Sterne | noch nicht bewertet | zuletzt 17.12.2026 | PAUSE
 Schweinekoteletts in Zwiebel-Senf-Sauce von milz-alfred | noch keine Sterne | noch nicht bewertet | zuletzt 11.12.2026 | PAUSE
 
-== GRUNDLEBENSMITTEL IM ANGEBOT (123) – je Sorte die 3 günstigsten nach Grundpreis ==
+== GRUNDLEBENSMITTEL IM ANGEBOT (122) – je Sorte die 3 günstigsten nach Grundpreis ==
 Butter | Kaufland | Butter (Weihenstephan) | oder Die Streichzarte mildgesäuert, Die Streichzarte auch ge | 0,85 EUR für 250 g = 3,40 EUR/kg
 Butter | Lidl | Butter (Weihenstephan) | Gekühlt. Je 250 g | 0,95 EUR für 250 g = 3,80 EUR/kg | erst ab Mittwoch
-Butter | Kaufland | Butter (Weihenstephan) | oder Die Streichzarte mildgesäuert, Die Streichzarte auch ge | 0,99 EUR für 250 g = 3,96 EUR/kg
+Butter | REWE | Original Irische Butter (Kerrygold) | oder Extra versch. Sorten, je 250-g-Pckg./Becher | 0,99 EUR für 250 g = 3,96 EUR/kg
 Milch | Lidl | Haltbare Fettarme Milch (Milbona) | 1,5 % Fett. Je 12 x 1 l | 8,00 EUR für 11940 ml = 0,67 EUR/l
 Milch | Kaufland | Haltbare Milch (Bärenmarke) | 1,5 oder 3,5 % Fett je 1-l-Packg. | 0,88 EUR für 1000 ml = 0,88 EUR/l
 Milch | ALDI Nord | Frische Milch (Weihenstephan) | 3,5 % Fett, 1-L-Packung | 0,95 EUR für 1000 ml = 0,95 EUR/l
@@ -402,7 +402,7 @@ Kaufland | Vegan Hack (Greenforce) | Fleischersatz · Fleischersatz | Fleischalt
 Lidl | Veganes (Rügenwalder Mühle) | Fleischersatz · Fleischersatz | HINWEIS: MIT LIDL PLUS APP Vegetarisches Sort | 2,49 EUR für 180 g = 13,83 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 REWE | Crispy Chickimicki Burger Vegan (The Vegetarian Butcher) | Fleischersatz · Fleischersatz | je 180-g-Pckg. oder Vivera Veganes Schnitzel  | 2,49 EUR für 180 g = 13,83 EUR/kg | nur bis Donnerstag
 REWE | Kräuter-Butter (Meggle) | Fleischersatz · Fleischersatz | je 5 x 20-g-Pckg. oder Kräuter-Tube Vegan je  | 1,49 EUR für 100 g = 14,90 EUR/kg | nur bis Donnerstag
-REWE | Veganer Aufschnitt (Lekka) | Fleischersatz · Fleischersatz | versch. Sorten, je 70-g-Pckg | 1,19 EUR für 70 g = 17,00 EUR/kg | nur bis Donnerstag
+REWE | Veganer Aufschnitt (Lekka) | Fleischersatz · Fleischersatz | versch. Sorten, je 70-g-Pckg. | 1,19 EUR für 70 g = 17,00 EUR/kg | nur bis Donnerstag
 REWE | Kräuter-Tube Vegan (Meggle) | Fleischersatz · Fleischersatz | je 80-ml-Tube oder Kräuter-Butter je 5 x 20-g | 1,49 EUR für 80 ml = 18,63 EUR/l | nur bis Donnerstag
 Kaufland | Bio Crunchy Strawberries Vegan (Nucao) | Fleischersatz · Fleischersatz | gefriergetrocknete Bio-Erdbeeren in dunkler K | 2,29 EUR für 50 g = 45,80 EUR/kg | nur bis Donnerstag
 Netto Marken-Discount | Elektrolyte Plus Vegan (Sanotact) | Fleischersatz · Fleischersatz | HINWEIS: MIT NETTO APP 2.69 € 60 g / 10 Stück | 2,99 EUR für 60 g = 49,83 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
@@ -472,8 +472,8 @@ Kaufland | Kohlrabi | Kohl | Ital. Kohlrabi, lose Kl. I je Stück | 0,59 EUR fü
 ALDI Nord | Rotkohl | Kohl | Lose Ware, Klasse 1, Deutschland, kg-Preis | 0,69 EUR je kg (Grundpreis, keine Packung)
 Netto Marken-Discount | Kohlrabi | Kohl | Stück Italien, Kl. I | 0,69 EUR für 1 Stk | nur bis Donnerstag
 nahkauf | Rotkohl | Kohl | Kl. I, je kg | 0,77 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
-REWE | Rotkohl | Kohl | Kl. I, je 1 kg | 0,77 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 REWE | Rotkohl (Rewe Regional) | Kohl | Kl. I, je 1 kg | 0,77 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
+REWE | Rotkohl | Kohl | Kl. I, je 1 kg | 0,77 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 ALDI Nord | Rosenkohl | Kohl | Klasse 1, Niederlande, 750-g-Netz | 0,88 EUR für 752 g = 1,17 EUR/kg | erst ab Mittwoch
 Kaufland | Rosenkohl | Kohl | Niederl./belg. Kl. I je 750-g-Netz | 0,99 EUR für 750 g = 1,32 EUR/kg | nur bis Donnerstag
 ALDI Nord | Rotkohl (Hak) | Kohl | Mit Apfelstücken, 700-g-Glas | 1,19 EUR für 700 g = 1,70 EUR/kg | erst ab Mittwoch
@@ -583,14 +583,13 @@ Kaufland | Granatapfel XXL | Äpfel | Türk., lose je Stück | 2,99 EUR für 1 S
 REWE | Apfel Birne mit Dinkel (Bebivita) | Äpfel | oder Pfirsich-Maracuja in Apfel, je 250-ml-Gl | 1,19 EUR für 250 ml = 4,76 EUR/l | nur bis Donnerstag
 REWE | Ingwer Shot Apfel-Zitrone (Rewe to go) | Äpfel | je 125-ml-Fl. zzgl. 0.25 Pfand | 1,59 EUR für 125 ml = 12,72 EUR/l | nur bis Donnerstag
 
-== MILCH, KÄSE, EIER (179) ==
+== MILCH, KÄSE, EIER (178) ==
 PENNY | Buttercroissant (Bäckerkrönung) | Butter | je 3 Stück  Einzelpreis je Stück 0.49 | 1,00 EUR für 3 Stk | nur bis Donnerstag
 Netto Marken-Discount | Buttercroissant (Netto Backstube) | Butter | Stück | 0,39 EUR für 1 Stk | nur bis Donnerstag
 Kaufland | Butter (Weihenstephan) | Butter | oder Die Streichzarte mildgesäuert, Die Strei | 0,85 EUR für 250 g = 3,40 EUR/kg | nur bis Donnerstag
 Netto Marken-Discount | Butter (Sachsenmilch) | Butter | 250 g gekühlt | 0,88 EUR für 250 g = 3,52 EUR/kg | nur bis Donnerstag
 ALDI Nord | Deutsche Markenbutter (Milchwolke) | Butter | Mildgesäuert, 82 % Fett, 250-g-Packung | 0,89 EUR für 250 g = 3,56 EUR/kg | erst ab Mittwoch
 Lidl | Butter (Weihenstephan) | Butter | Gekühlt. Je 250 g | 0,95 EUR für 250 g = 3,80 EUR/kg | erst ab Mittwoch | nur bis Donnerstag
-Kaufland | Butter (Weihenstephan) | Butter | oder Die Streichzarte mildgesäuert, Die Strei | 0,99 EUR für 250 g = 3,96 EUR/kg | nur bis Donnerstag
 REWE | Original Irische Butter (Kerrygold) | Butter | oder Extra versch. Sorten, je 250-g-Pckg./Bec | 0,99 EUR für 250 g = 3,96 EUR/kg | nur bis Donnerstag
 PENNY | Bio Buttergemüse (Naturgut) | Butter | je 300 g | 1,49 EUR für 300 g = 4,97 EUR/kg | nur bis Donnerstag
 PENNY | Margarine (Becel) | Butter | Versch. Sorten, je 225 g | 1,29 EUR für 225 g = 5,73 EUR/kg | nur bis Donnerstag
@@ -645,7 +644,6 @@ REWE | Mascarpone (Galbani) | Käse | 80% Fett i.Tr., je 500-g-Becher | 4,49 EUR
 Lidl | Raclette-Grill SRGA 350 C1 (SilverCrest) | Käse | Details im Prospekt | 8,99 EUR für 1 Stk | nur bis Donnerstag
 PENNY | Mozzarella-Sticks (Lindenhof) | Käse | je 300 g | 2,79 EUR für 300 g = 9,30 EUR/kg | nur bis Donnerstag
 Kaufland | Pizzakäse (Kerrygold) | Käse | Orig. irisch. Pizzakäse oder Cheddar aus iris | 1,49 EUR für 150 g = 9,93 EUR/kg | nur bis Donnerstag
-Kaufland | Schnittkäse (Fol Epi) | Käse | HINWEIS: MIT KAUFLAND CARD XTRA 1.39 €  versc | 1,49 EUR für 150 g = 9,93 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 REWE | Finello Reibekäse (Arla) | Käse | HINWEIS: MIT APP 0.10 € REWE BONUS versch. So | 1,49 EUR für 150 g = 9,93 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 Kaufland | Bulgarischer Schafskäse (Vanela) | Käse | Weichkäse aus Schafsmilch, mit Ziegenmilch ve | 1,99 EUR für 200 g = 9,95 EUR/kg | nur bis Donnerstag
 ALDI Nord | Käsescheiben XXL (Milram) | Käse | Sorten: Burlander, Buttjer, Sylter, 260-g-Pac | 2,59 EUR für 260 g = 9,96 EUR/kg | erst ab Mittwoch
@@ -674,7 +672,7 @@ REWE | Mein Ofenkäse (Rougette) | Käse | fein-würzig Weichkäse, 60% Fett i.T
 REWE | Raclette Classic (Rougette) | Käse | Scheiben je 200-g-Pckg. | 2,49 EUR für 200 g = 12,45 EUR/kg | nur bis Donnerstag
 REWE | Raclette Scheiben (Emmi) | Käse | Classic Schweizer Schnittkäse, 47% Fett i. Tr | 2,49 EUR für 200 g = 12,45 EUR/kg | nur bis Donnerstag
 Lidl | Schafkäse (Gazi) | Käse | oder Ziegenkäse Mind. 50 % Fett i.Tr. In Salz | 4,99 EUR für 400 g = 12,47 EUR/kg | nur bis Donnerstag
-NORMA | Ofenkäse (Rougette) | Käse | Im Aktionsregal, je 320 g | 3,99 EUR für 320 g = 12,47 EUR/kg | erst ab Mittwoch
+NORMA | Ofenkäse (Rougette) | Käse | Im Aktionsregal, je 320 g | 3,99 EUR für 320 g = 12,47 EUR/kg
 PENNY | Raclette- Käse (Best Moments) | Käse | In den Sorten Natur, Pfeffer und Knoblauch, j | 7,49 EUR für 600 g = 12,48 EUR/kg | nur bis Donnerstag
 ALDI Nord | Weichkäse (St. Albray) | Käse | Vollmundig & würzig, 180-g-Packung | 2,29 EUR für 180 g = 12,72 EUR/kg
 REWE | Protein käse (Bergader) | Käse | je 125-g-Pckg. oder der Kleine Runde je 150-g | 1,59 EUR für 125 g = 12,72 EUR/kg | nur bis Donnerstag
@@ -684,6 +682,7 @@ PENNY | Selektion Der Radeberger Scheibenkäse (Heinrichsthaler) | Käse | Versc
 ALDI Nord | Gefüllter Weichkäse (Gourmet Finest Cuisine) | Käse | Käsezubereitung, verschiedene Sorten und Gewi | 2,79 EUR für 190 g = 14,68 EUR/kg
 Kaufland | Mozzarella Fior di Latte (Galbani) | Käse | gerieben oder gewürfelt, ideal für Pasta und  | 2,22 EUR für 150 g = 14,80 EUR/kg | nur bis Donnerstag
 PENNY | Käsescheiben (Géramont) | Käse | Sahnig-mild, je 150 g oder Weichkäse Versch.  | 2,22 EUR für 150 g = 14,80 EUR/kg | nur bis Donnerstag
+Kaufland | Schnittkäse (Fol Epi) | Käse | HINWEIS: MIT KAUFLAND CARD XTRA 1.39, versch. | 1,49 EUR für 100 g = 14,90 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 Kaufland | English Cheddar (Cathedral City) | Käse | Hartkäse, kräftig-würzig, 14 Monate gereift,  | 2,99 EUR für 200 g = 14,95 EUR/kg | nur bis Donnerstag
 Netto Marken-Discount | Weichkäse (Géramont) | Käse | 150 g - 200 g gekühlt, versch. Sorten | 2,29 EUR für 150 g = 15,27 EUR/kg | nur bis Donnerstag
 Lidl | Ziegenkäse (Der grüne Altenburger) | Käse | Versch. Sorten. Gekühlt. Je 90/100/150 g | 2,39 EUR für 150 g = 15,93 EUR/kg | erst ab Mittwoch | nur bis Donnerstag
@@ -691,7 +690,7 @@ Lidl | Ofen Raclette (Milbona) | Käse | Versch. Sorten. Gekühlt. Je 280 g | 4,
 PENNY | Raclette Speck (Best Moments) | Käse | je 120 g | 1,99 EUR für 120 g = 16,58 EUR/kg | nur bis Donnerstag
 ALDI Nord | Scheibenkäse (Old Amsterdam) | Käse | Pikant & Cremig, 130-g-Packung | 2,19 EUR für 130 g = 16,85 EUR/kg
 Kaufland | Mini Muuh Käse-Snack (Rupp) | Käse · Fertiggericht | mild im Geschmack, in Streifen geschnitten, 4 | 1,49 EUR für 84 g = 17,74 EUR/kg | nur bis Donnerstag
-REWE | Butterkäse (Bonbel) | Käse | frz. halbf. Schnittkäse, 48% Fett i.Tr., je 1 | 1,79 EUR je 100 g (Grundpreis, keine Packung) | nur bis Donnerstag
+REWE | Butterkäse (Bonbel) | Käse | franz. halbf. Schnittkäse, 48% Fett i.Tr., je | 1,79 EUR je 100 g (Grundpreis, keine Packung) | nur bis Donnerstag
 ALDI Nord | Weichkäse (Saint Agur) | Käse | Vollmundig-würzig und cremig, Blauschimmelkäs | 2,29 EUR für 125 g = 18,32 EUR/kg
 ALDI Nord | Scheibenkäse Das Original (Old Amsterdam) | Käse | Kräftig & Herzhaft, 115-g-Packung | 2,19 EUR für 115 g = 19,04 EUR/kg
 REWE | Leberkäse (Neuburger) | Käse | österreichische Spezialität, je 100 g | 1,99 EUR je 100 g (Grundpreis, keine Packung) | nur bis Donnerstag
@@ -733,7 +732,7 @@ Netto Marken-Discount | Frische Landmilch (Landliebe) | Milch | gekühlt, 3,8% F
 Lidl | Müllermilch (Müller) | Milch | HINWEIS: MIT LIDL PLUS APP 0.69 € Versch. Sor | 0,79 EUR für 399 ml = 1,98 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
 nahkauf | Müllermilch (Müller) | Milch | HINWEIS: MIT APP 0,10 € REWE BONUS versch. So | 0,79 EUR für 399 ml = 1,98 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
 PENNY | Müllermilch (Müller) | Milch | HINWEIS: MIT PENNY APP 0.69 € Versch. Sorten, | 0,79 EUR für 399 ml = 1,98 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
-REWE | Müllermilch (Müller) | Milch | HINWEIS: MIT APP 0.10 € REWE BONUS versch. So | 0,79 EUR für 399 ml = 1,98 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
+REWE | Müllermilch (Müller) | Milch | HINWEIS: MIT APP 0,10 € REWE BONUS versch. So | 0,79 EUR für 399 ml = 1,98 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
 Kaufland | Kaffeemilchmischgetränk (K-To Go) | Milch | versch. Sorten, gekühlt je 250-ml-Becher | 0,59 EUR für 250 g = 2,36 EUR/kg | nur bis Donnerstag
 Kaufland | Scheuermilch (Viss) | Milch | Citrus oder Original je 500-ml-Fl. | 1,59 EUR für 500 ml = 3,18 EUR/l | nur bis Donnerstag
 PENNY | Buttermilch Quark High Protein (Milram) | Milch | je 250 g | 0,99 EUR für 250 g = 3,96 EUR/kg | nur bis Donnerstag
@@ -866,7 +865,7 @@ REWE | Soße (Knorr) | Soße/Würze | versch. Sorten, ausreichend für 3 x 250 m
 PENNY | Delikatess Saucen (Maggi) | Soße/Würze | Versch. Sorten, je 2 x 275 ml | 0,89 EUR für 549 g = 1,62 EUR/kg | nur bis Donnerstag
 PENNY | Gewürzketchup (Hela) | Soße/Würze | Versch. Sorten, je 800 ml | 1,89 EUR für 801 ml = 2,36 EUR/l | nur bis Donnerstag
 nahkauf | Gewürz-Ketchup (Hela) | Soße/Würze | versch. Sorten, je 800-ml-Fl. | 1,99 EUR für 799 ml = 2,49 EUR/l | nur bis Donnerstag
-REWE | Gewürz-Ketchup (Hela) | Soße/Würze | versch. Sorten, je 800-ml-Fl. | 1,99 EUR für 799 ml = 2,49 EUR/l | nur bis Donnerstag
+REWE | Gewürz-Ketchup (Hela) | Soße/Würze | Curry versch. Sorten, je 800-ml-Fl. | 1,99 EUR für 799 ml = 2,49 EUR/l | nur bis Donnerstag
 ALDI Nord | Tomato-Ketchup (Heinz) | Soße/Würze | Tomatig-fruchtiger Klassiker mit feiner Würze | 2,99 EUR für 1168 ml = 2,56 EUR/l
 Lidl | Herzhafte Filets in Sauce (Max & Mila's World) | Soße/Würze | HINWEIS: MIT LIDL PLUS APP Alleinfuttermittel | 2,99 EUR für 1020 g = 2,93 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 REWE | Feinschmecker Sauce (Knorr) | Soße/Würze | versch. Sorten, ausreichend für 250 ml, je Bt | 0,79 EUR für 250 ml = 3,16 EUR/l | nur bis Donnerstag
@@ -880,7 +879,7 @@ Netto Marken-Discount | Gewürztraminer Qualitätswein | Soße/Würze | 0,75 l |
 Netto Marken-Discount | Delikatess Senf (Thomy) | Soße/Würze | mittelscharf 240 ml | 1,00 EUR für 240 ml = 4,17 EUR/l | nur bis Donnerstag
 nahkauf | Tomato-Ketchup (Heinz) | Soße/Würze | HINWEIS: MIT APP 0,10 € REWE BONUS oder Mayon | 1,79 EUR für 400 ml = 4,47 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
 PENNY | Snacksaucen (Heinz) | Soße/Würze · Fertiggericht | Versch. Sorten, je 400 ml | 1,79 EUR für 400 ml = 4,47 EUR/l | nur bis Donnerstag
-REWE | Tomato-Ketchup (Heinz) | Soße/Würze | HINWEIS: MIT APP 0.10 € REWE BONUS oder Mayon | 1,79 EUR für 400 ml = 4,47 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
+REWE | Tomato-Ketchup (Heinz) | Soße/Würze | HINWEIS: MIT APP 0,10 € REWE BONUS oder Mayon | 1,79 EUR für 400 ml = 4,47 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
 REWE | Delikatess Senf (Thomy) | Soße/Würze | mittelscharf, je 200-ml-Tube | 0,99 EUR für 200 ml = 4,95 EUR/l | nur bis Donnerstag
 REWE | Mittelscharfer Delikatess Senf (Thomy) | Soße/Würze | je 200-ml-Tube | 0,99 EUR für 200 ml = 4,95 EUR/l | nur bis Donnerstag
 Lidl | Gewürzketchup (Hela) | Soße/Würze | Versch. Sorten. Je 300 ml | 1,49 EUR für 300 ml = 4,97 EUR/l | nur bis Donnerstag
@@ -893,14 +892,14 @@ Kaufland | Essig (Mazzetti) | Soße/Würze | Aceto Balsamico di Modena IGP oder 
 Netto Marken-Discount | Delikatess Mayonnaise (Thomy) | Soße/Würze | oder Remoulade 200 ml | 1,79 EUR für 200 ml = 8,95 EUR/l | nur bis Donnerstag
 REWE | Sriracha Sauce Mayoo (Flying Goose Brand) | Soße/Würze | je 200-ml-Fl. | 1,79 EUR für 200 ml = 8,95 EUR/l | nur bis Donnerstag
 PENNY | Bio Brühe (Naturgut) | Soße/Würze | Versch. Sorten, je 140 g | 1,39 EUR für 140 g = 9,93 EUR/kg | nur bis Donnerstag
-Kaufland | Pesto (Barilla) | Soße/Würze | HINWEIS: MIT KAUFLAND CARD XTRA 1.69€ versch. | 1,99 EUR für 200 g = 9,95 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
+Kaufland | Pesto (Barilla) | Soße/Würze | HINWEIS: MIT KAUFLAND CARD XTRA 1.69 € versch | 1,99 EUR für 200 g = 9,95 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 REWE | Dijon-Senf (Maille) | Soße/Würze | versch. Sorten, je 200-ml-Glas | 1,99 EUR für 200 ml = 9,95 EUR/l | nur bis Donnerstag
 Netto Marken-Discount | Premium Pesto (Lieblings) | Soße/Würze | versch. Sorten 190 g | 1,99 EUR für 190 g = 10,47 EUR/kg | nur bis Donnerstag
 Kaufland | Fondue (Appenzeller Switzerland) | Soße/Würze | Schmelzkäsezubereitung, hergestellt aus beste | 4,99 EUR für 400 g = 12,47 EUR/kg | nur bis Donnerstag
 Lidl | Elektrisches Fondue SFE 1500 E4 (SilverCrest) | Soße/Würze | Details im Prospekt | 14,99 EUR für 1 Stk | nur bis Donnerstag
 Lidl | Elektrisches Fondue SFE 1500 E5 (SilverCrest) | Soße/Würze | Details im Prospekt | 14,99 EUR für 1 Stk | nur bis Donnerstag
 nahkauf | Helles Italien Essig (Rewe Feine Welt) | Soße/Würze | je 250-ml-Fl. | 3,99 EUR für 250 ml = 15,96 EUR/l | nur bis Donnerstag
-REWE | Helles Italien Essig (Rewe Feine Welt) | Soße/Würze | Italien je 250-ml-Fl. | 3,99 EUR für 250 ml = 15,96 EUR/l | nur bis Donnerstag
+REWE | Helles Italien Essig (Rewe Feine Welt) | Soße/Würze | je 250-ml-Fl. | 3,99 EUR für 250 ml = 15,96 EUR/l | nur bis Donnerstag
 Kaufland | Bio-Gewürze (K-Bio) | Soße/Würze | versch. Sorten je 35 - 55-g-Glas | 0,99 EUR für 55 g = 18,00 EUR/kg | nur bis Donnerstag
 Lidl | Gewürzmühlen (Kotanyi) | Soße/Würze | Versch. Sorten. Je 20/33/35/36/ 45/48/50/88/9 | 1,79 EUR für 92 g = 19,46 EUR/kg | nur bis Donnerstag
 Netto Marken-Discount | Das Original Tessiner Senfsauce (Wolfram Berge) | Soße/Würze | 60 ml versch. Sorten | 2,49 EUR für 60 ml = 41,50 EUR/l | nur bis Donnerstag
@@ -928,7 +927,7 @@ Lidl | Petersilie | unsicher | HINWEIS: MIT LIDL PLUS APP 1.19 Ursprung: Deu | 1
 REWE | Kosmonaut Helles alkoholfrei (Mauritius) | unsicher | oder Helles je 20 x 0,5-l-Fl.-Kasten zzgl. 3. | 9,99 EUR für 9990 ml = 1,00 EUR/l | nur bis Donnerstag
 Kaufland | Bio-Bourbon Vanilleschote (K-Bio) | unsicher | Organic, ideal für feine Desserts oder Gebäck | 2,29 EUR für 2 Stk | nur bis Donnerstag
 nahkauf | Ananas Extra Sweet | unsicher | Kl. I, je 1 kg | 1,29 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
-REWE | Ananas Extra Sweet | unsicher | Extra Sweet Kl. I, je 1 kg | 1,29 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
+REWE | Ananas Extra Sweet | unsicher | Kl. I, je 1 kg | 1,29 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 Lidl | Kidney Bohnen (Freshona) | unsicher | Je 425 ml; Abtropfgewicht: 360 g | 0,55 EUR für 359 g = 1,53 EUR/kg | nur bis Donnerstag
 Kaufland | Organic Haferflocken XXL (K-Bio) | unsicher | 100 % Hafervollkorn, zart oder kernig je 1-kg | 1,55 EUR für 1000 g = 1,55 EUR/kg | nur bis Donnerstag
 Kaufland | Kefir (Müller) | unsicher | oder Ayran Sauermilchgetränk, 1,5 % Fett, ode | 0,88 EUR für 500 g = 1,76 EUR/kg | nur bis Donnerstag
@@ -1129,13 +1128,13 @@ Netto Marken-Discount | Premium Pils (Hasseröder) | HINWEIS: MIT NETTO PLUS APP
 Kaufland | Bier (Freiberger) | herbfrisch, auch alkoholfrei 0,0 % (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl. | 8,99 EUR
 Kaufland | Premium Pils (Hasseröder) | HINWEIS: MIT KAUFLAND CARD XTRA 7.49, (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl. | 8,99 EUR | Kunden-App beachten
 nahkauf | Pils (Bitburger) | oder Radler versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand, auch alkoholfrei | 9,99 EUR
-REWE | Pils (Bitburger) | oder alkoholfrei versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 9,99 EUR
 REWE | Kosmonaut Helles alkoholfrei (Mauritius) | oder Helles je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 9,99 EUR
+REWE | Pils (Bitburger) | oder alkoholfrei versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 9,99 EUR
 nahkauf | Pils (Ur Krostitzer) | versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand, auch alkoholfrei | 10,49 EUR
+REWE | Pils (Ur Krostitzer) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 10,49 EUR
 REWE | Pilsener (Jever) | oder Fun versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand auch alkoholfrei | 10,49 EUR
 REWE | Pilsner (Radeberger Pilsner) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 10,49 EUR
 REWE | Pils (Freiberger) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 10,49 EUR
-REWE | Pils (Ur Krostitzer) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 10,49 EUR
 Kaufland | Pils (Krombacher) | oder Radler (+ 3.10 Pfand) je Ka. 20 x 0,5-I-FI. | 10,99 EUR
 Netto Marken-Discount | Pilsener (Jever) | oder Jever Fun Alkoholfrei 20 x 0,5 l zzgl. Pfand 3.10 | 11,99 EUR
 
