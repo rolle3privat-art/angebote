@@ -1,5 +1,5 @@
 SUPERMARKT-ANGEBOTE 21.12.2026 bis 27.12.2026
-Stand: 22.12.2026 06:01 | 895 Angebote zum Kochen
+Stand: 22.12.2026 12:01 | 895 Angebote zum Kochen
 WOCHENSTART: 2026-12-21
 VOLLSTÄNDIG: ja
 LÄDEN: Kaufland 189 | REWE 152 | ALDI Nord 128 | Lidl 117 | Netto Marken-Discount 115 | PENNY 114 | nahkauf 47 | NORMA 33
@@ -45,7 +45,7 @@ Pizza Margherita - nach italienischer Art von ugl82 | noch keine Sterne | noch n
 Rinderrouladen im Bräter von Katja242 | noch keine Sterne | noch nicht bewertet | zuletzt 17.12.2026 | PAUSE
 Schweinekoteletts in Zwiebel-Senf-Sauce von milz-alfred | noch keine Sterne | noch nicht bewertet | zuletzt 11.12.2026 | PAUSE
 
-== GRUNDLEBENSMITTEL IM ANGEBOT (131) – je Sorte die 3 günstigsten nach Grundpreis ==
+== GRUNDLEBENSMITTEL IM ANGEBOT (132) – je Sorte die 3 günstigsten nach Grundpreis ==
 Butter | Kaufland | Butter (Weihenstephan) | oder Die Streichzarte mildgesäuert, Die Streichzarte auch ge | 0,85 EUR für 250 g = 3,40 EUR/kg
 Butter | Lidl | Butter (Weihenstephan) | Gekühlt. Je 250 g | 0,95 EUR für 250 g = 3,80 EUR/kg | erst ab Mittwoch
 Butter | REWE | Original Irische Butter (Kerrygold) | oder Extra versch. Sorten, je 250-g-Pckg./Becher | 0,99 EUR für 250 g = 3,96 EUR/kg
@@ -143,9 +143,9 @@ Lidl | Barbarie Entenbrustfilet (Deluxe) | Ente · Brust · natur | Ca. 266–45
 REWE | Barbarieentenbrust (Rewe Beste Wahl) | Ente · Brust · natur · tiefgekühlt | tiefgefroren, je 400-g-Pckg. | 6,49 EUR für 400 g = 16,22 EUR/kg | nur bis Donnerstag
 REWE | Barbarie Entenbrust-Filet (Le Gaulois) | Ente · Brust · natur | SB-verpackt, je 1 kg | 22,90 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 ALDI Nord | Gebackene Entenbrust (Gourmet Finest Cuisine) | Ente · Brust · gegart | Gepökelt und gegart, 80-g-Packung | 1,99 EUR für 80 g = 24,88 EUR/kg
-Kaufland | Junge Ente (Wiesenhof) | Ente · ganzes Tier · natur · tiefgekühlt | HKL A, bratfertig, mit Innereien, 2 - 2,6-kg- | 4,99 EUR für 1996 g = 2,50 EUR/kg | nur bis Donnerstag
 Lidl | Junge Ente | Ente · ganzes Tier · natur | HINWEIS: MIT LIDL PLUS APP HKL A. Ohne Innere | 3,99 EUR je kg (Grundpreis, keine Packung) (nur mit Kunden-App) | nur bis Donnerstag
 Netto Marken-Discount | Junge Ente | Ente · ganzes Tier · natur | pro kg küchenfertig, ohne Innereien, ca. 2 kg | 4,49 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
+Kaufland | Junge Ente (Wiesenhof) | Ente · ganzes Tier · natur · tiefgekühlt | HKL A, bratfertig, mit Innereien, 2 - 2,6-kg- | 4,99 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 Lidl | Junge Ente | Ente · ganzes Tier · natur | HKL A. Ohne Innereien. Gekühlt. Ca. 1,7–2,6 k | 5,49 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 PENNY | Frische deutsche Ente (Mühlenhof) | Ente · ganzes Tier · natur · unsicher | Ganz, mit Innereien, Haltungsform 2, versch.  | 5,55 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 ALDI Nord | Junge Ente | Ente · ganzes Tier · natur | Frisch, aus Deutschland, HKL A, ohne Innereie | 5,79 EUR je kg (Grundpreis, keine Packung)
@@ -688,7 +688,7 @@ REWE | Mein Ofenkäse (Rougette) | Käse | fein-würzig Weichkäse, 60% Fett i.T
 REWE | Raclette Classic (Rougette) | Käse | Scheiben je 200-g-Pckg. | 2,49 EUR für 200 g = 12,45 EUR/kg | nur bis Donnerstag
 REWE | Raclette Scheiben (Emmi) | Käse | Classic Schweizer Schnittkäse, 47% Fett i. Tr | 2,49 EUR für 200 g = 12,45 EUR/kg | nur bis Donnerstag
 Lidl | Schafkäse (Gazi) | Käse | oder Ziegenkäse Mind. 50 % Fett i.Tr. In Salz | 4,99 EUR für 400 g = 12,47 EUR/kg | nur bis Donnerstag
-NORMA | Ofenkäse (Rougette) | Käse | Im Aktionsregal, je 320 g | 3,99 EUR für 320 g = 12,47 EUR/kg
+NORMA | Ofenkäse (Rougette) | Käse | Im Aktionsregal, je 320 g | 3,99 EUR für 320 g = 12,47 EUR/kg | erst ab Mittwoch
 PENNY | Raclette- Käse (Best Moments) | Käse | In den Sorten Natur, Pfeffer und Knoblauch, j | 7,49 EUR für 600 g = 12,48 EUR/kg | nur bis Donnerstag
 ALDI Nord | Weichkäse (St. Albray) | Käse | Vollmundig & würzig, 180-g-Packung | 2,29 EUR für 180 g = 12,72 EUR/kg
 REWE | Protein käse (Bergader) | Käse | je 125-g-Pckg. oder der Kleine Runde je 150-g | 1,59 EUR für 125 g = 12,72 EUR/kg | nur bis Donnerstag
@@ -708,7 +708,7 @@ Kaufland | Schnittkäse (K-Gold Edition) | Käse | Appenzeller mild-würzig oder
 PENNY | Raclette Speck (Best Moments) | Käse | je 120 g | 1,99 EUR für 120 g = 16,58 EUR/kg | nur bis Donnerstag
 ALDI Nord | Scheibenkäse (Old Amsterdam) | Käse | Pikant & Cremig, 130-g-Packung | 2,19 EUR für 130 g = 16,85 EUR/kg
 Kaufland | Mini Muuh Käse-Snack (Rupp) | Käse · Fertiggericht | mild im Geschmack, in Streifen geschnitten, 4 | 1,49 EUR für 84 g = 17,74 EUR/kg | nur bis Donnerstag
-REWE | Butterkäse (Bonbel) | Käse | franz. halbf. Schnittkäse, 48% Fett i.Tr., je | 1,79 EUR je 100 g (Grundpreis, keine Packung) | nur bis Donnerstag
+REWE | Butterkäse (Bonbel) | Käse | frz. halbf. Schnittkäse, 48% Fett i.Tr., je 1 | 1,79 EUR je 100 g (Grundpreis, keine Packung) | nur bis Donnerstag
 Kaufland | Pecorino Romano DOP (K-Gold Edition) | Käse | aus 100 % Schafsmilch, mind. 5 Monate naturge | 3,59 EUR für 200 g = 17,95 EUR/kg | nur bis Donnerstag
 ALDI Nord | Weichkäse (Saint Agur) | Käse | Vollmundig-würzig und cremig, Blauschimmelkäs | 2,29 EUR für 125 g = 18,32 EUR/kg
 ALDI Nord | Scheibenkäse Das Original (Old Amsterdam) | Käse | Kräftig & Herzhaft, 115-g-Packung | 2,19 EUR für 115 g = 19,04 EUR/kg
@@ -752,7 +752,7 @@ Netto Marken-Discount | Frische Landmilch (Landliebe) | Milch | gekühlt, 3,8% F
 Lidl | Müllermilch (Müller) | Milch | HINWEIS: MIT LIDL PLUS APP 0.69 € Versch. Sor | 0,79 EUR für 399 ml = 1,98 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
 nahkauf | Müllermilch (Müller) | Milch | HINWEIS: MIT APP 0,10 € REWE BONUS versch. So | 0,79 EUR für 399 ml = 1,98 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
 PENNY | Müllermilch (Müller) | Milch | HINWEIS: MIT PENNY APP 0.69 € Versch. Sorten, | 0,79 EUR für 399 ml = 1,98 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
-REWE | Müllermilch (Müller) | Milch | HINWEIS: MIT APP 0.10 € REWE BONUS versch. So | 0,79 EUR für 399 ml = 1,98 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
+REWE | Müllermilch (Müller) | Milch | HINWEIS: MIT APP 0,10 € REWE BONUS versch. So | 0,79 EUR für 399 ml = 1,98 EUR/l (nur mit Kunden-App) | nur bis Donnerstag
 Kaufland | Kaffeemilchmischgetränk (K-To Go) | Milch | versch. Sorten, gekühlt je 250-ml-Becher | 0,59 EUR für 250 g = 2,36 EUR/kg | nur bis Donnerstag
 Kaufland | Scheuermilch (Viss) | Milch | Citrus oder Original je 500-ml-Fl. | 1,59 EUR für 500 ml = 3,18 EUR/l | nur bis Donnerstag
 PENNY | Buttermilch Quark High Protein (Milram) | Milch | je 250 g | 0,99 EUR für 250 g = 3,96 EUR/kg | nur bis Donnerstag
@@ -826,7 +826,7 @@ PENNY | Mini Croissant (Ruggeri) | Brot/Brötchen | Versch. Sorten, je 200 g | 1
 Lidl | Brotaufstrich (Popp) | Brot/Brötchen | Versch. Sorten. Gekühlt. Je 250 g. Standardpa | 1,89 EUR für 250 g = 7,56 EUR/kg | nur bis Donnerstag
 Lidl | Brot XXL (Block House) | Brot/Brötchen | Versch. Sorten. Gekühlt. Je 250/254 g | 1,99 EUR für 250 g = 7,96 EUR/kg | nur bis Donnerstag
 nahkauf | Brotaufstrich (Popp) | Brot/Brötchen | HINWEIS: MIT APP 0,10 € REWE BONUS versch. So | 1,29 EUR für 150 g = 8,60 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
-REWE | Brotaufstrich (Popp) | Brot/Brötchen | HINWEIS: MIT APP 0,10 € REWE BONUS versch. So | 1,29 EUR für 150 g = 8,60 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
+REWE | Brotaufstrich (Popp) | Brot/Brötchen | HINWEIS: MIT APP 0.10 € REWE BONUS versch. So | 1,29 EUR für 150 g = 8,60 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 nahkauf | Landbrot (Schär) | Brot/Brötchen | gluten- u. laktosefrei je 275-g-Pckg. oder Me | 2,79 EUR für 275 g = 10,15 EUR/kg | nur bis Donnerstag
 REWE | Landbrot (Schär) | Brot/Brötchen | gluten- u. laktosefrei je 275-g-Pckg. oder Me | 2,79 EUR für 275 g = 10,15 EUR/kg | nur bis Donnerstag
 Lidl | Eis-Croissant (Bon Gelati) | Brot/Brötchen · tiefgekühlt | Versch. Sorten. Tiefgefroren. Je 2x 100 g | 2,99 EUR für 200 g = 14,95 EUR/kg | nur bis Donnerstag
@@ -915,21 +915,21 @@ REWE | Mittelscharfer Delikatess Senf (Thomy) | Soße/Würze | je 200-ml-Tube | 
 Lidl | Gewürzketchup (Hela) | Soße/Würze | Versch. Sorten. Je 300 ml | 1,49 EUR für 300 ml = 4,97 EUR/l | nur bis Donnerstag
 nahkauf | Soßenbinder (Mondamin) | Soße/Würze | versch. Sorten, je 250-g-Pckg. | 1,29 EUR für 250 g = 5,16 EUR/kg | nur bis Donnerstag
 PENNY | Saucen (Werder) | Soße/Würze | Versch. Sorten, je 250 ml | 1,29 EUR für 250 ml = 5,16 EUR/l | nur bis Donnerstag
-REWE | Soßenbinder (Mondamin) | Soße/Würze | versch. Sorten, je 250-g-Pckg. | 1,29 EUR für 250 ml = 5,16 EUR/l | nur bis Donnerstag
+REWE | Soßenbinder (Mondamin) | Soße/Würze | versch. Sorten, je 250-g-Pckg. | 1,29 EUR für 250 g = 5,16 EUR/kg | nur bis Donnerstag
 Lidl | BBQ Saucen (Bull's  Eye) | Soße/Würze | Versch. Sorten. Je 300 ml | 1,99 EUR für 300 ml = 6,63 EUR/l | nur bis Donnerstag
 NORMA | Feinkost Sauce (Heinz) | Soße/Würze | je 220 ml | 1,49 EUR für 220 ml = 6,77 EUR/l | erst ab Mittwoch
 Kaufland | Essig (Mazzetti) | Soße/Würze | Aceto Balsamico di Modena IGP oder Condimento | 3,49 EUR für 500 ml = 6,98 EUR/l | nur bis Donnerstag
 Netto Marken-Discount | Delikatess Mayonnaise (Thomy) | Soße/Würze | oder Remoulade 200 ml | 1,79 EUR für 200 ml = 8,95 EUR/l | nur bis Donnerstag
 REWE | Sriracha Sauce Mayoo (Flying Goose Brand) | Soße/Würze | je 200-ml-Fl. | 1,79 EUR für 200 ml = 8,95 EUR/l | nur bis Donnerstag
 PENNY | Bio Brühe (Naturgut) | Soße/Würze | Versch. Sorten, je 140 g | 1,39 EUR für 140 g = 9,93 EUR/kg | nur bis Donnerstag
-Kaufland | Pesto (Barilla) | Soße/Würze | HINWEIS: MIT KAUFLAND CARD XTRA 1.69 € versch | 1,99 EUR für 200 g = 9,95 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
+Kaufland | Pesto (Barilla) | Soße/Würze | HINWEIS: MIT KAUFLAND CARD XTRA 1.69€ versch. | 1,99 EUR für 200 g = 9,95 EUR/kg (nur mit Kunden-App) | nur bis Donnerstag
 REWE | Dijon-Senf (Maille) | Soße/Würze | versch. Sorten, je 200-ml-Glas | 1,99 EUR für 200 ml = 9,95 EUR/l | nur bis Donnerstag
 Netto Marken-Discount | Premium Pesto (Lieblings) | Soße/Würze | versch. Sorten 190 g | 1,99 EUR für 190 g = 10,47 EUR/kg | nur bis Donnerstag
 Kaufland | Fondue (Appenzeller Switzerland) | Soße/Würze | Schmelzkäsezubereitung, hergestellt aus beste | 4,99 EUR für 400 g = 12,47 EUR/kg | nur bis Donnerstag
 Lidl | Elektrisches Fondue SFE 1500 E4 (SilverCrest) | Soße/Würze | Details im Prospekt | 14,99 EUR für 1 Stk | nur bis Donnerstag
 Lidl | Elektrisches Fondue SFE 1500 E5 (SilverCrest) | Soße/Würze | Details im Prospekt | 14,99 EUR für 1 Stk | nur bis Donnerstag
 nahkauf | Helles Italien Essig (Rewe Feine Welt) | Soße/Würze | je 250-ml-Fl. | 3,99 EUR für 250 ml = 15,96 EUR/l | nur bis Donnerstag
-REWE | Helles Italien Essig (Rewe Feine Welt) | Soße/Würze | Italien je 250-ml-Fl. | 3,99 EUR für 250 ml = 15,96 EUR/l | nur bis Donnerstag
+REWE | Helles Italien Essig (Rewe Feine Welt) | Soße/Würze | je 250-ml-Fl. | 3,99 EUR für 250 ml = 15,96 EUR/l | nur bis Donnerstag
 Kaufland | Bio-Gewürze (K-Bio) | Soße/Würze | versch. Sorten je 35 - 55-g-Glas | 0,99 EUR für 55 g = 18,00 EUR/kg | nur bis Donnerstag
 Lidl | Gewürzmühlen (Kotanyi) | Soße/Würze | Versch. Sorten. Je 20/33/35/36/ 45/48/50/88/9 | 1,79 EUR für 92 g = 19,46 EUR/kg | nur bis Donnerstag
 Netto Marken-Discount | Das Original Tessiner Senfsauce (Wolfram Berge) | Soße/Würze | 60 ml versch. Sorten | 2,49 EUR für 60 ml = 41,50 EUR/l | nur bis Donnerstag
@@ -959,7 +959,7 @@ Lidl | Petersilie | unsicher | HINWEIS: MIT LIDL PLUS APP 1.19 Ursprung: Deu | 1
 REWE | Kosmonaut Helles alkoholfrei (Mauritius) | unsicher | oder Helles je 20 x 0,5-l-Fl.-Kasten zzgl. 3. | 9,99 EUR für 9990 ml = 1,00 EUR/l | nur bis Donnerstag
 Kaufland | Bio-Bourbon Vanilleschote (K-Bio) | unsicher | Organic, ideal für feine Desserts oder Gebäck | 2,29 EUR für 2 Stk | nur bis Donnerstag
 nahkauf | Ananas Extra Sweet | unsicher | Kl. I, je 1 kg | 1,29 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
-REWE | Ananas Extra Sweet | unsicher | Kl. I, je 1 kg | 1,29 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
+REWE | Ananas Extra Sweet | unsicher | Extra Sweet Kl. I, je 1 kg | 1,29 EUR je kg (Grundpreis, keine Packung) | nur bis Donnerstag
 Lidl | Kidney Bohnen (Freshona) | unsicher | Je 425 ml; Abtropfgewicht: 360 g | 0,55 EUR für 359 g = 1,53 EUR/kg | nur bis Donnerstag
 Kaufland | Organic Haferflocken XXL (K-Bio) | unsicher | 100 % Hafervollkorn, zart oder kernig je 1-kg | 1,55 EUR für 1000 g = 1,55 EUR/kg | nur bis Donnerstag
 Kaufland | Kefir (Müller) | unsicher | oder Ayran Sauermilchgetränk, 1,5 % Fett, ode | 0,88 EUR für 500 g = 1,76 EUR/kg | nur bis Donnerstag
@@ -1170,13 +1170,13 @@ Netto Marken-Discount | Premium Pils (Hasseröder) | HINWEIS: MIT NETTO PLUS APP
 Kaufland | Bier (Freiberger) | herbfrisch, auch alkoholfrei 0,0 % (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl. | 8,99 EUR
 Kaufland | Premium Pils (Hasseröder) | HINWEIS: MIT KAUFLAND CARD XTRA 7.49, (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl. | 8,99 EUR | Kunden-App beachten
 nahkauf | Pils (Bitburger) | oder Radler versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand, auch alkoholfrei | 9,99 EUR
-REWE | Kosmonaut Helles alkoholfrei (Mauritius) | oder Helles je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 9,99 EUR
 REWE | Pils (Bitburger) | oder alkoholfrei versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 9,99 EUR
+REWE | Kosmonaut Helles alkoholfrei (Mauritius) | oder Helles je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 9,99 EUR
 nahkauf | Pils (Ur Krostitzer) | versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand, auch alkoholfrei | 10,49 EUR
+REWE | Pils (Ur Krostitzer) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 10,49 EUR
 REWE | Pilsener (Jever) | oder Fun versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand auch alkoholfrei | 10,49 EUR
 REWE | Pilsner (Radeberger Pilsner) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 10,49 EUR
 REWE | Pils (Freiberger) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 10,49 EUR
-REWE | Pils (Ur Krostitzer) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 10,49 EUR
 Kaufland | Pils (Krombacher) | oder Radler (+ 3.10 Pfand) je Ka. 20 x 0,5-I-FI. | 10,99 EUR
 Netto Marken-Discount | Pilsener (Jever) | oder Jever Fun Alkoholfrei 20 x 0,5 l zzgl. Pfand 3.10 | 11,99 EUR
 
