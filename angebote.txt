@@ -1,5 +1,5 @@
 SUPERMARKT-ANGEBOTE 21.12.2026 bis 27.12.2026
-Stand: 25.12.2026 12:00 | 138 Angebote zum Kochen
+Stand: 25.12.2026 18:00 | 138 Angebote zum Kochen
 WOCHENSTART: 2026-12-21
 VOLLSTÄNDIG: nein – diese Läden haben die neue Woche noch nicht veröffentlicht: Kaufland, Netto Marken-Discount, Lidl, REWE, PENNY
 LÄDEN: ALDI Nord 101 | NORMA 36 | Lidl 1
@@ -226,12 +226,12 @@ ALDI Nord | Kräuterbutter-Trio (Meggle) | Butter | Enthält verschiedene Sorten
 ALDI Nord | Streichzart XXL (Meggle) | Butter · Streichfett | Verschiedene Sorten, Sorten: Gesalzen, Ungesa | 1,99 EUR für 400 g = 4,98 EUR/kg
 ALDI Nord | Bunte Eier (Landfreude) | Eier | Gekocht und gefärbt, aus Bodenhaltung, 6er-Pa | 1,99 EUR für 1 Stk
 NORMA | Gratinkäse (Leckerrom) | Käse | Im Kühlregal, je 250 g | 1,79 EUR für 250 g = 7,16 EUR/kg
-ALDI Nord | Käsescheiben XXL (Milram) | Käse | Verschiedene Sorten, Sorten: Rahmkäse, Müritz | 2,59 EUR für 260 g = 9,96 EUR/kg | erst ab Mittwoch
+ALDI Nord | Käsescheiben XXL (Milram) | Käse | Sorten: Burlander, Buttjer, Sylter, 260-g-Pac | 2,59 EUR für 260 g = 9,96 EUR/kg | erst ab Mittwoch
 ALDI Nord | Ofenkäse (Rougette) | Käse | Verschiedene Sorten, Sorten: Cremig-mild, Fei | 3,49 EUR für 320 g = 10,91 EUR/kg | erst ab Mittwoch
 ALDI Nord | Raclette-Käse (Gourmet Finest Cuisine) | Käse | Packung enthält verschiedene Sorten, Sorten:  | 6,79 EUR für 600 g = 11,32 EUR/kg
 ALDI Nord | Frischkäsering (Milsani) | Käse | Frischkäsezubereitung, verschiedene Sorten, S | 1,49 EUR für 125 g = 11,92 EUR/kg | erst ab Mittwoch
 ALDI Nord | Hirtenkäse (Patros) | Käse | Hirtenkäse oder Feta, verschiedene Sorten und | 1,79 EUR für 150 g = 11,93 EUR/kg
-NORMA | Ofenkäse (Rougette) | Käse | Im Aktionsregal, je 320 g | 3,99 EUR für 320 g = 12,47 EUR/kg | erst ab Mittwoch
+NORMA | Ofenkäse (Rougette) | Käse | Im Aktionsregal, je 320 g | 3,99 EUR für 320 g = 12,47 EUR/kg
 ALDI Nord | Weichkäse (St. Albray) | Käse | Vollmundig & würzig, 180-g-Packung | 2,29 EUR für 180 g = 12,72 EUR/kg
 ALDI Nord | Gefüllter Weichkäse (Gourmet Finest Cuisine) | Käse | Käsezubereitung, verschiedene Sorten und Gewi | 2,79 EUR für 190 g = 14,68 EUR/kg
 ALDI Nord | Scheibenkäse (Old Amsterdam) | Käse | Pikant & Cremig, 130-g-Packung | 2,19 EUR für 130 g = 16,85 EUR/kg
