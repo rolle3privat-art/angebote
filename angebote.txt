@@ -1,5 +1,5 @@
 SUPERMARKT-ANGEBOTE 28.12.2026 bis 03.01.2027
-Stand: 26.12.2026 18:00 | 380 Angebote zum Kochen
+Stand: 26.12.2026 21:00 | 380 Angebote zum Kochen
 WOCHENSTART: 2026-12-28
 VOLLSTÄNDIG: nein – diese Läden haben die neue Woche noch nicht veröffentlicht: Netto Marken-Discount, REWE, PENNY
 LÄDEN: Kaufland 227 | Lidl 99 | NORMA 40 | ALDI Nord 14
@@ -346,7 +346,7 @@ Lidl | Käsescheiben (Fol Epi) | Käse | Versch. Sorten. Gekühlt. Je 90/110/100
 Kaufland | Bio-Gouda Schnittkäse | Käse | Bioland, Butterkäse oder Maasdamer, in Scheib | 1,99 EUR für 200 g = 9,95 EUR/kg
 Lidl | Back Käse (Alpenhain) | Käse | Versch. Sorten. Gekühlt. Je 200 g | 1,99 EUR für 200 g = 9,95 EUR/kg
 Lidl | Raclettekäse (Milbona) | Käse | Versch. Sorten. Gekühlt. Je 200 g | 1,99 EUR für 200 g = 9,95 EUR/kg
-ALDI Nord | Käsescheiben XXL (Milram) | Käse | Sorten: Burlander, Buttjer, Sylter, 260-g-Pac | 2,59 EUR für 260 g = 9,96 EUR/kg | nur bis Dienstag
+ALDI Nord | Käsescheiben XXL (Milram) | Käse | Verschiedene Sorten, Sorten: Rahmkäse, Müritz | 2,59 EUR für 260 g = 9,96 EUR/kg | nur bis Dienstag
 Kaufland | Käse-Snacks (K-Classic) | Käse · Fertiggericht | HINWEIS: MIT KAUFLAND CARD XTRA 1.99€ Gouda-  | 2,22 EUR für 220 g = 10,09 EUR/kg (nur mit Kunden-App)
 NORMA | Schmelzkäse (Milkana) | Käse | Aus unserem Sortiment, je 190 g | 1,99 EUR für 190 g = 10,47 EUR/kg
 Lidl | Raclette-Variation (Let‘s Party) | Käse | Mit den Sorten Weißwein, Pfeffer & Geräuchert | 6,49 EUR für 600 g = 10,82 EUR/kg
@@ -412,8 +412,8 @@ Kaufland | Baguette (K-Classic) | Brot/Brötchen | mit Kräuterbutter mit Kräut
 Lidl | Bio Brötchen 4 Körner Krusti (Grafschafter) | Brot/Brötchen | BIOLAND Je 380 g | 1,99 EUR für 380 g = 5,24 EUR/kg
 Kaufland | Brotchips (K-Classic) | Brot/Brötchen | versch. Sorten je 250-g-Packg. | 1,49 EUR für 250 g = 5,96 EUR/kg
 Lidl | Brot XXL (Meggle) | Brot/Brötchen | Versch. Sorten. Gekühlt. Je 250 g | 1,79 EUR für 250 g = 7,16 EUR/kg
+Kaufland | Pikanter Brotaufstrich (Popp) | Brot/Brötchen | HINWEIS: MIT KAUFLAND CARD XTRA 0.99€ versch. | 1,19 EUR für 150 g = 7,93 EUR/kg (nur mit Kunden-App)
 Kaufland | Schoko-Brezeln (K-Classic) | Brot/Brötchen | mit Vollmilch-Schokolade oder Zartbitter-Scho | 1,19 EUR für 140 g = 8,50 EUR/kg
-Kaufland | Pikanter Brotaufstrich (Popp) | Brot/Brötchen | HINWEIS: MIT KAUFLAND CARD XTRA 0.99€ versch. | 1,19 EUR für 125 g = 9,52 EUR/kg (nur mit Kunden-App)
 Kaufland | Haferflocken (K-Classic) | Haferflocken | zart oder kernig je 500-g-Packg. 4 für 2 € | 0,59 EUR für 500 g = 1,18 EUR/kg | erst ab Samstag
 Kaufland | Spaghetti (K-Classic) | Nudeln | Fusilli, Penne Rigate, Maccaroni, Linguine od | 0,59 EUR für 500 g = 1,18 EUR/kg
 Lidl | Pasta (Delverde) | Nudeln | Versch. Sorten. Je 1 kg | 1,69 EUR je kg (Grundpreis, keine Packung)
@@ -557,9 +557,9 @@ Kaufland | Schmelzkäsezubereitung (Adler Edelcreme) | Frischkäse/Aufstrich | 2
 
 == BIERKÄSTEN BIS 12,00 EUR (3) – Preis ohne Pfand ==
 ★ = unser Lieblingsbier (Berliner Kindl, Berliner Pilsner – in dieser Reihenfolge am liebsten).
-Kaufland | Pils (Beck's) | oder Gold (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl. | 9,99 EUR
 Kaufland | Bier (Lübzer) | oder Biermischgetränk versch. Sorten, auch alkoholfrei (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl | 9,99 EUR
 Kaufland | Premium Pils (Bitburger) | (+ 3.42 Pfand) je Ka. 24 x 0,33-l-Fl./(+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl. | 9,99 EUR
+Kaufland | Pils (Beck's) | oder Gold (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl. | 9,99 EUR
 
 == WINDELN / PAMPERS (0) ==
 Aktuell kein Windel-Angebot gefunden.
