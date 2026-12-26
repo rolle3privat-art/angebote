@@ -1,5 +1,5 @@
 SUPERMARKT-ANGEBOTE 28.12.2026 bis 03.01.2027
-Stand: 26.12.2026 12:00 | 380 Angebote zum Kochen
+Stand: 26.12.2026 18:00 | 380 Angebote zum Kochen
 WOCHENSTART: 2026-12-28
 VOLLSTÄNDIG: nein – diese Läden haben die neue Woche noch nicht veröffentlicht: Netto Marken-Discount, REWE, PENNY
 LÄDEN: Kaufland 227 | Lidl 99 | NORMA 40 | ALDI Nord 14
@@ -557,8 +557,8 @@ Kaufland | Schmelzkäsezubereitung (Adler Edelcreme) | Frischkäse/Aufstrich | 2
 
 == BIERKÄSTEN BIS 12,00 EUR (3) – Preis ohne Pfand ==
 ★ = unser Lieblingsbier (Berliner Kindl, Berliner Pilsner – in dieser Reihenfolge am liebsten).
-Kaufland | Bier (Lübzer) | oder Biermischgetränk versch. Sorten, auch alkoholfrei (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl | 9,99 EUR
 Kaufland | Pils (Beck's) | oder Gold (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl. | 9,99 EUR
+Kaufland | Bier (Lübzer) | oder Biermischgetränk versch. Sorten, auch alkoholfrei (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl | 9,99 EUR
 Kaufland | Premium Pils (Bitburger) | (+ 3.42 Pfand) je Ka. 24 x 0,33-l-Fl./(+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl. | 9,99 EUR
 
 == WINDELN / PAMPERS (0) ==
