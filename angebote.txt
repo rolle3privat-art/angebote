@@ -1,5 +1,5 @@
 SUPERMARKT-ANGEBOTE 28.12.2026 bis 03.01.2027
-Stand: 29.12.2026 06:00 | 736 Angebote zum Kochen
+Stand: 29.12.2026 12:01 | 736 Angebote zum Kochen
 WOCHENSTART: 2026-12-28
 VOLLSTÄNDIG: ja
 LÄDEN: Kaufland 228 | Lidl 101 | ALDI Nord 99 | REWE 90 | Netto Marken-Discount 83 | PENNY 64 | NORMA 44 | nahkauf 27
@@ -455,9 +455,9 @@ ALDI Nord | Cherrydatteltomaten XXL | Tomaten | Klasse 1, Ursprung siehe Etikett
 Kaufland | Romatomaten | Tomaten | Span. Kl. I je 500-g-Schale | 1,29 EUR für 500 g = 2,58 EUR/kg
 Netto Marken-Discount | Rispentomaten | Tomaten | 1 kg Italien / Niederlande, Kl. I | 2,69 EUR je kg (Grundpreis, keine Packung)
 Kaufland | Miniromatomaten | Tomaten | Marokk. Kl. I je 500-g-Packg. | 1,49 EUR für 500 g = 2,98 EUR/kg
+Lidl | Dattel-Cherrytomaten | Tomaten | HINWEIS: MIT LIDL PLUS APP 1.25 €  Ursprung:  | 1,59 EUR für 500 g = 3,18 EUR/kg (nur mit Kunden-App) | erst ab Mittwoch
 NORMA | Pizzateig & Tomatensauce (Villa Gusto) | Tomaten | Im Kühlregal, je 600 g | 1,99 EUR für 599 g = 3,32 EUR/kg
 Kaufland | Tomatenmark (K-Classic) | Tomaten | 3-fach konzentriert je 200-g-Tube | 0,69 EUR für 200 g = 3,45 EUR/kg | erst ab Samstag
-Lidl | Dattel-Cherrytomaten | Tomaten | HINWEIS: MIT LIDL PLUS APP 1.69 € Ursprung: S | 1,89 EUR für 500 g = 3,78 EUR/kg (nur mit Kunden-App) | erst ab Mittwoch
 Netto Marken-Discount | Mini-Pflaumen-Rispentomaten | Tomaten | Niederlande, Kl. I 300 g Schale | 1,49 EUR für 300 g = 4,97 EUR/kg | erst ab Samstag
 Kaufland | Bio Tomatensauce (Ppura) | Tomaten | für Kinder, ohne Zucker je 340-g-Glas | 3,39 EUR für 340 g = 9,97 EUR/kg
 PENNY | Mini-Cherry-Rispentomaten (Best Moments) | Tomaten | Kl. I, je 200-g-Schale | 2,49 EUR für 200 g = 12,45 EUR/kg
@@ -466,7 +466,7 @@ REWE | Honigtomaten (Looye) | Tomaten | Kl. Extra, je 180-g-Schale | 3,49 EUR f�
 Netto Marken-Discount | Limetten (Chiquita) | Zitrusfrüchte | 4er Schale Vietnam, Kl. I | 1,00 EUR für 4 Stk
 REWE | Limetten (Rewe Beste Wahl) | Zitrusfrüchte | Ursprung und Sorte: siehe Etikett, Kl. I, je  | 1,19 EUR für 4 Stk
 Kaufland | Bio-Limetten (K-Bio) | Zitrusfrüchte | ORGANIC Kl. I je 4-St.-Packg. | 1,49 EUR für 4 Stk
-Lidl | Bio Limetten | Zitrusfrüchte | Ursprung: Kolumbien/Brasilien Klasse I Je 4 S | 1,79 EUR für 4 Stk
+Lidl | Bio Limetten | Zitrusfrüchte | Ursprung: Kolumbien/Brasilien Klasse I Je 4 S | 1,49 EUR für 4 Stk
 Lidl | Bio-Zitronen | Zitrusfrüchte | Ursprung: Italien/Spanien Klasse I Je Stück | 0,59 EUR für 1 Stk | erst ab Mittwoch
 nahkauf | Zitrone (Rewe Beste Wahl) | Zitrusfrüchte | Sorte: siehe Etikett, Kl. I, je St. | 0,59 EUR für 1 Stk
 REWE | Zitrone (Rewe Beste Wahl) | Zitrusfrüchte | Sorte: siehe Etikett, Kl. I, je St. | 0,59 EUR für 1 Stk
@@ -528,7 +528,7 @@ PENNY | Fruchtsecco Granatapfel (Rotkäppchen) | Äpfel | oder Sekt Versch. Sort
 Kaufland | Butter-Toast (K-Classic) | Butter | oder Vollkorntoast je 500-g-Packg. | 0,79 EUR für 500 g = 1,58 EUR/kg | erst ab Samstag
 ALDI Nord | Buttergemüse XXL (All Seasons) | Butter | Mit Butter-Kräuter-Sauce verfeinert, 750-g-Be | 1,99 EUR für 751 g = 2,65 EUR/kg
 ALDI Nord | Deutsche Markenbutter (Milchwolke) | Butter | Mildgesäuert, 82 % Fett, 250-g-Packung | 0,89 EUR für 250 g = 3,56 EUR/kg | nur bis Dienstag
-ALDI Nord | Rama mit Butter XXL | Butter | Gesalzen, 400-g-Packung | 1,99 EUR für 400 g = 4,98 EUR/kg
+ALDI Nord | Rama mit Butter XXL | Butter | Ungesalzen, 400-g-Packung | 1,99 EUR für 400 g = 4,98 EUR/kg
 ALDI Nord | Butter (Kerrygold) | Butter | Aus irischer Weidemilch, 250-g-Packung | 1,49 EUR für 250 g = 5,96 EUR/kg
 PENNY | Black Truffle & Butter (Pringles) | Butter | je 185 g oder Nachos Paprika, je 150 g | 1,39 EUR für 185 g = 7,51 EUR/kg
 ALDI Nord | Kräuterbutter (Meggle) | Butter | Original, 5x20-g-Packung | 1,49 EUR für 100 g = 14,90 EUR/kg | nur bis Dienstag
@@ -588,7 +588,7 @@ Lidl | Weißkäse XXL (Patros) | Käse | Versch. Sorten. Aus Kuhoder Schaf-/Zieg
 Lidl | Käsefondue (Deluxe) | Käse | Mit Appenzeller. Enthält Alkohol. Gekühlt. Je | 4,49 EUR für 400 g = 11,22 EUR/kg
 Lidl | Raclette Käse (Let‘s Party) | Käse | Gekühlt. Je 400 g | 4,49 EUR für 400 g = 11,22 EUR/kg
 Lidl | Schweizer Raclette Platte (Deluxe) | Käse | 300 g | 3,49 EUR für 300 g = 11,63 EUR/kg
-ALDI Nord | Camembert-Creme (Alpenhain) | Käse | Verschiedene Sorten, Sorten: Natur, Gartenkrä | 1,49 EUR für 125 g = 11,92 EUR/kg | erst ab Mittwoch
+ALDI Nord | Camembert-Creme (Alpenhain) | Käse | Verschiedene Sorten, Sorten: Steinpilz, Schwa | 1,49 EUR für 125 g = 11,92 EUR/kg | erst ab Mittwoch
 ALDI Nord | Frischkäsering (Milsani) | Käse | Frischkäsezubereitung, verschiedene Sorten, S | 1,49 EUR für 125 g = 11,92 EUR/kg | nur bis Dienstag
 Netto Marken-Discount | Frischkäseringe (Castello) | Käse | 125 g gekühlt, versch. Sorten | 1,49 EUR für 125 g = 11,92 EUR/kg
 Kaufland | Käse-Snacks (K-Classic) | Käse · Fertiggericht | Bergkäse/Gouda je 220-g-Packg. | 2,69 EUR für 220 g = 12,23 EUR/kg
@@ -653,7 +653,7 @@ PENNY | Mini Max Quark (Milprima) | Quark/Joghurt | HINWEIS: MIT PENNY APP je 12
 Netto Marken-Discount | Almighurt Joghurt (Ehrmann) | Quark/Joghurt | HINWEIS: MIT NETTO PLUS APP 0.29 € 150 g gekü | 0,35 EUR für 150 g = 2,33 EUR/kg (nur mit Kunden-App)
 PENNY | Joghurt Crisp (Milprima) | Quark/Joghurt | Versch. Sorten, je 175 g | 0,45 EUR für 175 g = 2,57 EUR/kg
 PENNY | Joghurt mit der Ecke XXL (Müller) | Quark/Joghurt | HINWEIS: MIT PENNY APP 0.33 € Versch. Sorten, | 0,39 EUR für 150 g = 2,60 EUR/kg (nur mit Kunden-App) | erst ab Samstag
-ALDI Nord | Joghurt (Landliebe) | Quark/Joghurt | Verschiedene Sorten, Sorten: Vanille, Heidelb | 0,44 EUR für 150 g = 2,93 EUR/kg | erst ab Mittwoch
+ALDI Nord | Joghurt (Landliebe) | Quark/Joghurt | Verschiedene Sorten, Sorten: Himbeere, Kirsch | 0,44 EUR für 150 g = 2,93 EUR/kg | erst ab Mittwoch
 Lidl | Bio Cremiger Joghurt mild (Milbona) | Quark/Joghurt | BIOLAND Mild. Mind. 3,8 % Fett. Gekühlt. Je 4 | 1,79 EUR für 601 ml = 2,98 EUR/l
 Kaufland | Rahmjoghurt (Weihenstephan) | Quark/Joghurt | versch. Sorten, 10 % Fett, gekühlt je 150-g-B | 0,49 EUR für 150 g = 3,27 EUR/kg | erst ab Samstag
 nahkauf | Soja-Joghurtalternativen (Alpro) | Quark/Joghurt | HINWEIS: MIT APP 0,20 € REWE BONUS versch. So | 1,79 EUR für 400 g = 4,47 EUR/kg (nur mit Kunden-App)
@@ -682,7 +682,7 @@ Kaufland | Bauernbrötchen mit Saaten (Kaufland Bäckerei) | Brot/Brötchen | mi
 Kaufland | Weizenmischbrot (Kaufland Bäckerei) | Brot/Brötchen | mit Natursauerteig gebacken je 1-kg-Stück | 1,49 EUR für 1000 g = 1,49 EUR/kg
 Lidl | Ciabatta (Lidl Backshop) | Brot/Brötchen | HINWEIS: MIT LIDL PLUS APP  Je 300 g | 0,59 EUR für 299 g = 1,97 EUR/kg (nur mit Kunden-App)
 Kaufland | Baguette Parisienne (Kaufland Bäckerei) | Brot/Brötchen | HINWEIS: MIT KAUFLAND CARD XTRA nach franz. A | 0,99 EUR für 419 g = 2,36 EUR/kg (nur mit Kunden-App)
-NORMA | Brotaufstrich XL (Rama) | Brot/Brötchen | je 725 g | 1,99 EUR für 726 g = 2,74 EUR/kg | erst ab Samstag
+NORMA | Brotaufstrich XL (Rama) | Brot/Brötchen | je 725 g | 1,99 EUR für 726 g = 2,74 EUR/kg
 nahkauf | Unsere Goldstücke 9 Weizenbrötchen (Coppenrath & Wiese) | Brot/Brötchen · tiefgekühlt | HINWEIS: MIT APP 0,20 € REWE BONUS tiefgefror | 1,49 EUR für 450 g = 3,31 EUR/kg (nur mit Kunden-App)
 REWE | Unsere Goldstücke 9 Weizenbrötchen (Coppenrath & Wiese) | Brot/Brötchen · tiefgekühlt | HINWEIS: MIT APP 0,20 € REWE BONUS tiefgefror | 1,49 EUR für 450 g = 3,31 EUR/kg (nur mit Kunden-App)
 Kaufland | Eiweissbrot (Harry Brot) | Brot/Brötchen | HINWEIS: MIT KAUFLAND CARD XTRA 1.79€ geschni | 1,99 EUR für 500 g = 3,98 EUR/kg (nur mit Kunden-App) | erst ab Samstag
@@ -788,7 +788,7 @@ REWE | Reines Sonnenblumenöl (Thomy) | Öl | reich an Vitamin E, je 750-ml-Fl. 
 Netto Marken-Discount | Reines Sonnenblumenöl (Thomy) | Öl | HINWEIS: MIT NETTO PLUS APP 1.99 € reich an V | 2,49 EUR für 750 ml = 3,32 EUR/l (nur mit Kunden-App) | erst ab Mittwoch
 Kaufland | Bio-Olivenöl (K-Bio) | Öl | extra nativ, ausschließlich mit mechanischen  | 4,99 EUR für 750 ml = 6,65 EUR/l
 ALDI Nord | Natives Olivenöl Extra (Bellasan) | Öl | Erste Güteklasse, 500-ml-Flasche | 3,49 EUR für 500 ml = 6,98 EUR/l | erst ab Mittwoch
-NORMA | Olivenöl (Bertolli) | Öl | je 500 ml | 5,99 EUR für 500 ml = 11,98 EUR/l | erst ab Samstag
+NORMA | Olivenöl (Bertolli) | Öl | je 500 ml | 5,99 EUR für 500 ml = 11,98 EUR/l
 Kaufland | Olivenöl Cucina (Bertolli) | Öl | oder natives Olivenöl extra Originale je 500- | 7,99 EUR für 500 ml = 15,98 EUR/l
 
 == SONSTIGES (93) ==
@@ -972,8 +972,8 @@ Kaufland | Schmelzkäsezubereitung (Adler Edelcreme) | Frischkäse/Aufstrich | 2
 ★ | PENNY | Jubiläums Pilsener (Berliner Kindl) | HINWEIS: MIT PENNY APP 9.29 €  Zzgl. 3.10 Pfand, je 20 x 0,5 l | 9,99 EUR | Kunden-App beachten
 ★ | Netto Marken-Discount | Pils (Berliner Pilsner) | 20 x 0,5 l zzgl. Pfand 3.10 | 9,99 EUR
 Netto Marken-Discount | Weißbier (Erdinger Brauhaus) | HINWEIS: MIT NETTO APP 8.44 €  Hell oder Alkoholfrei 11 x 0,5 Liter zzgl. Pfand 2.38 | 8,99 EUR | Kunden-App beachten
-Kaufland | Bier (Lübzer) | oder Biermischgetränk versch. Sorten, auch alkoholfrei (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl | 9,99 EUR
 Kaufland | Pils (Beck's) | oder Gold (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl. | 9,99 EUR
+Kaufland | Bier (Lübzer) | oder Biermischgetränk versch. Sorten, auch alkoholfrei (+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl | 9,99 EUR
 Kaufland | Premium Pils (Bitburger) | (+ 3.42 Pfand) je Ka. 24 x 0,33-l-Fl./(+ 3.10 Pfand) je Ka. 20 x 0,5-l-Fl. | 9,99 EUR
 nahkauf | Pils (Beck's) | versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 9,99 EUR
 nahkauf | Pilsner (Feldschlößchen) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand. Auch alkoholfrei | 9,99 EUR
@@ -982,9 +982,9 @@ REWE | Pils (Beck's) | versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand
 nahkauf | Pils (Lübzer) | versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand. Auch alkoholfrei | 10,49 EUR
 REWE | Pils (Lübzer) | versch. Sorten, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand auch alkoholfrei | 10,49 EUR
 nahkauf | Pilsener (Veltins) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand. Auch alkoholfrei | 10,99 EUR
-Netto Marken-Discount | Premium Pils (Bitburger) | HINWEIS: MIT NETTO APP 9.99 € 20 x 0,5 Liter zzgl. Pfand 3.10 | 10,99 EUR | Kunden-App beachten
 Netto Marken-Discount | Feinherbes Pilsner (Ur Krostitzer) | 20 x 0,5 Liter zzgl. Pfand 3.10 | 10,99 EUR
 Netto Marken-Discount | Pils (Krombacher) | oder Alkoholfrei 20 x 0,5 l zzgl. Pfand 3.10 | 10,99 EUR | erst ab Samstag
+Netto Marken-Discount | Premium Pils (Bitburger) | HINWEIS: MIT NETTO APP 9.99 € 20 x 0,5 Liter zzgl. Pfand 3.10 | 10,99 EUR | Kunden-App beachten
 REWE | Pilsener (Veltins) | je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand | 10,99 EUR
 
 == WINDELN / PAMPERS (2) ==
